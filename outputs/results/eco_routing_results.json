@@ -1,0 +1,414 @@
+{
+  "num_trips_evaluated": 500,
+  "num_bottleneck_incident_edges": 30,
+  "incident_edge_indices": [
+    142,
+    200,
+    435,
+    475,
+    541,
+    596,
+    598,
+    628,
+    715,
+    791,
+    1270,
+    1368,
+    1474,
+    1494,
+    1495,
+    1525,
+    1732,
+    1878,
+    1892,
+    2296,
+    2298,
+    2303,
+    2338,
+    2351,
+    2560,
+    2635,
+    2639,
+    2654,
+    2780,
+    2815
+  ],
+  "peak_window": "13:00-18:00 (Day 4 Test)",
+  "normal_weekday_peak": {
+    "Static Shortest (Dijkstra)": {
+      "num_trips": 500,
+      "avg_travel_time_s": 729.5,
+      "travel_time_saving_pct": 0.0,
+      "avg_co2_g": 947.02,
+      "co2_saving_pct": 0.0
+    },
+    "Reactive Real-Time": {
+      "num_trips": 500,
+      "avg_travel_time_s": 728.36,
+      "travel_time_saving_pct": 0.16,
+      "avg_co2_g": 948.13,
+      "co2_saving_pct": -0.12
+    },
+    "FedTwin Eco-Routing (Proposed)": {
+      "num_trips": 500,
+      "avg_travel_time_s": 730.49,
+      "travel_time_saving_pct": -0.14,
+      "avg_co2_g": 941.35,
+      "co2_saving_pct": 0.6
+    }
+  },
+  "arterial_incident_resilience": {
+    "Static Shortest (Dijkstra)": {
+      "num_trips": 500,
+      "avg_travel_time_s": 755.78,
+      "travel_time_saving_pct": 0.0,
+      "avg_co2_g": 959.59,
+      "co2_saving_pct": 0.0
+    },
+    "Reactive Real-Time": {
+      "num_trips": 500,
+      "avg_travel_time_s": 755.68,
+      "travel_time_saving_pct": 0.01,
+      "avg_co2_g": 961.31,
+      "co2_saving_pct": -0.18
+    },
+    "FedTwin Eco-Routing (Proposed)": {
+      "num_trips": 500,
+      "avg_travel_time_s": 750.86,
+      "travel_time_saving_pct": 0.65,
+      "avg_co2_g": 964.8,
+      "co2_saving_pct": -0.54
+    }
+  },
+  "arterial_incident_affected_only": {
+    "Static Shortest (Dijkstra)": {
+      "num_trips": 197,
+      "avg_travel_time_s": 864.33,
+      "travel_time_saving_pct": 0.0,
+      "avg_co2_g": 1061.99,
+      "co2_saving_pct": 0.0
+    },
+    "Reactive Real-Time": {
+      "num_trips": 197,
+      "avg_travel_time_s": 865.25,
+      "travel_time_saving_pct": -0.11,
+      "avg_co2_g": 1065.3,
+      "co2_saving_pct": -0.31
+    },
+    "FedTwin Eco-Routing (Proposed)": {
+      "num_trips": 197,
+      "avg_travel_time_s": 850.52,
+      "travel_time_saving_pct": 1.6,
+      "avg_co2_g": 1081.04,
+      "co2_saving_pct": -1.79
+    }
+  },
+  "pareto_normal_sweep": [
+    {
+      "eco_weight_co2": 0.0,
+      "all_trips": {
+        "Static Shortest (Dijkstra)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 729.5,
+          "travel_time_saving_pct": 0.0,
+          "avg_co2_g": 947.02,
+          "co2_saving_pct": 0.0
+        },
+        "Reactive Real-Time": {
+          "num_trips": 500,
+          "avg_travel_time_s": 728.36,
+          "travel_time_saving_pct": 0.16,
+          "avg_co2_g": 948.13,
+          "co2_saving_pct": -0.12
+        },
+        "FedTwin Eco-Routing (Proposed)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 729.87,
+          "travel_time_saving_pct": -0.05,
+          "avg_co2_g": 943.93,
+          "co2_saving_pct": 0.33
+        }
+      },
+      "incident_affected_trips": null
+    },
+    {
+      "eco_weight_co2": 0.15,
+      "all_trips": {
+        "Static Shortest (Dijkstra)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 729.5,
+          "travel_time_saving_pct": 0.0,
+          "avg_co2_g": 947.02,
+          "co2_saving_pct": 0.0
+        },
+        "Reactive Real-Time": {
+          "num_trips": 500,
+          "avg_travel_time_s": 728.36,
+          "travel_time_saving_pct": 0.16,
+          "avg_co2_g": 948.13,
+          "co2_saving_pct": -0.12
+        },
+        "FedTwin Eco-Routing (Proposed)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 730.49,
+          "travel_time_saving_pct": -0.14,
+          "avg_co2_g": 941.35,
+          "co2_saving_pct": 0.6
+        }
+      },
+      "incident_affected_trips": null
+    },
+    {
+      "eco_weight_co2": 0.3,
+      "all_trips": {
+        "Static Shortest (Dijkstra)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 729.5,
+          "travel_time_saving_pct": 0.0,
+          "avg_co2_g": 947.02,
+          "co2_saving_pct": 0.0
+        },
+        "Reactive Real-Time": {
+          "num_trips": 500,
+          "avg_travel_time_s": 728.36,
+          "travel_time_saving_pct": 0.16,
+          "avg_co2_g": 948.13,
+          "co2_saving_pct": -0.12
+        },
+        "FedTwin Eco-Routing (Proposed)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 731.34,
+          "travel_time_saving_pct": -0.25,
+          "avg_co2_g": 939.18,
+          "co2_saving_pct": 0.83
+        }
+      },
+      "incident_affected_trips": null
+    },
+    {
+      "eco_weight_co2": 0.5,
+      "all_trips": {
+        "Static Shortest (Dijkstra)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 729.5,
+          "travel_time_saving_pct": 0.0,
+          "avg_co2_g": 947.02,
+          "co2_saving_pct": 0.0
+        },
+        "Reactive Real-Time": {
+          "num_trips": 500,
+          "avg_travel_time_s": 728.36,
+          "travel_time_saving_pct": 0.16,
+          "avg_co2_g": 948.13,
+          "co2_saving_pct": -0.12
+        },
+        "FedTwin Eco-Routing (Proposed)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 733.8,
+          "travel_time_saving_pct": -0.59,
+          "avg_co2_g": 935.78,
+          "co2_saving_pct": 1.19
+        }
+      },
+      "incident_affected_trips": null
+    }
+  ],
+  "pareto_incident_sweep": [
+    {
+      "eco_weight_co2": 0.0,
+      "all_trips": {
+        "Static Shortest (Dijkstra)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 755.78,
+          "travel_time_saving_pct": 0.0,
+          "avg_co2_g": 959.59,
+          "co2_saving_pct": 0.0
+        },
+        "Reactive Real-Time": {
+          "num_trips": 500,
+          "avg_travel_time_s": 755.68,
+          "travel_time_saving_pct": 0.01,
+          "avg_co2_g": 961.31,
+          "co2_saving_pct": -0.18
+        },
+        "FedTwin Eco-Routing (Proposed)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 750.28,
+          "travel_time_saving_pct": 0.73,
+          "avg_co2_g": 967.49,
+          "co2_saving_pct": -0.82
+        }
+      },
+      "incident_affected_trips": {
+        "Static Shortest (Dijkstra)": {
+          "num_trips": 197,
+          "avg_travel_time_s": 864.33,
+          "travel_time_saving_pct": 0.0,
+          "avg_co2_g": 1061.99,
+          "co2_saving_pct": 0.0
+        },
+        "Reactive Real-Time": {
+          "num_trips": 197,
+          "avg_travel_time_s": 865.25,
+          "travel_time_saving_pct": -0.11,
+          "avg_co2_g": 1065.3,
+          "co2_saving_pct": -0.31
+        },
+        "FedTwin Eco-Routing (Proposed)": {
+          "num_trips": 197,
+          "avg_travel_time_s": 850.16,
+          "travel_time_saving_pct": 1.64,
+          "avg_co2_g": 1082.54,
+          "co2_saving_pct": -1.93
+        }
+      }
+    },
+    {
+      "eco_weight_co2": 0.15,
+      "all_trips": {
+        "Static Shortest (Dijkstra)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 755.78,
+          "travel_time_saving_pct": 0.0,
+          "avg_co2_g": 959.59,
+          "co2_saving_pct": 0.0
+        },
+        "Reactive Real-Time": {
+          "num_trips": 500,
+          "avg_travel_time_s": 755.68,
+          "travel_time_saving_pct": 0.01,
+          "avg_co2_g": 961.31,
+          "co2_saving_pct": -0.18
+        },
+        "FedTwin Eco-Routing (Proposed)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 750.86,
+          "travel_time_saving_pct": 0.65,
+          "avg_co2_g": 964.8,
+          "co2_saving_pct": -0.54
+        }
+      },
+      "incident_affected_trips": {
+        "Static Shortest (Dijkstra)": {
+          "num_trips": 197,
+          "avg_travel_time_s": 864.33,
+          "travel_time_saving_pct": 0.0,
+          "avg_co2_g": 1061.99,
+          "co2_saving_pct": 0.0
+        },
+        "Reactive Real-Time": {
+          "num_trips": 197,
+          "avg_travel_time_s": 865.25,
+          "travel_time_saving_pct": -0.11,
+          "avg_co2_g": 1065.3,
+          "co2_saving_pct": -0.31
+        },
+        "FedTwin Eco-Routing (Proposed)": {
+          "num_trips": 197,
+          "avg_travel_time_s": 850.52,
+          "travel_time_saving_pct": 1.6,
+          "avg_co2_g": 1081.04,
+          "co2_saving_pct": -1.79
+        }
+      }
+    },
+    {
+      "eco_weight_co2": 0.3,
+      "all_trips": {
+        "Static Shortest (Dijkstra)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 755.78,
+          "travel_time_saving_pct": 0.0,
+          "avg_co2_g": 959.59,
+          "co2_saving_pct": 0.0
+        },
+        "Reactive Real-Time": {
+          "num_trips": 500,
+          "avg_travel_time_s": 755.68,
+          "travel_time_saving_pct": 0.01,
+          "avg_co2_g": 961.31,
+          "co2_saving_pct": -0.18
+        },
+        "FedTwin Eco-Routing (Proposed)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 750.62,
+          "travel_time_saving_pct": 0.68,
+          "avg_co2_g": 961.11,
+          "co2_saving_pct": -0.16
+        }
+      },
+      "incident_affected_trips": {
+        "Static Shortest (Dijkstra)": {
+          "num_trips": 197,
+          "avg_travel_time_s": 864.33,
+          "travel_time_saving_pct": 0.0,
+          "avg_co2_g": 1061.99,
+          "co2_saving_pct": 0.0
+        },
+        "Reactive Real-Time": {
+          "num_trips": 197,
+          "avg_travel_time_s": 865.25,
+          "travel_time_saving_pct": -0.11,
+          "avg_co2_g": 1065.3,
+          "co2_saving_pct": -0.31
+        },
+        "FedTwin Eco-Routing (Proposed)": {
+          "num_trips": 197,
+          "avg_travel_time_s": 848.63,
+          "travel_time_saving_pct": 1.82,
+          "avg_co2_g": 1074.32,
+          "co2_saving_pct": -1.16
+        }
+      }
+    },
+    {
+      "eco_weight_co2": 0.5,
+      "all_trips": {
+        "Static Shortest (Dijkstra)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 755.78,
+          "travel_time_saving_pct": 0.0,
+          "avg_co2_g": 959.59,
+          "co2_saving_pct": 0.0
+        },
+        "Reactive Real-Time": {
+          "num_trips": 500,
+          "avg_travel_time_s": 755.68,
+          "travel_time_saving_pct": 0.01,
+          "avg_co2_g": 961.31,
+          "co2_saving_pct": -0.18
+        },
+        "FedTwin Eco-Routing (Proposed)": {
+          "num_trips": 500,
+          "avg_travel_time_s": 751.04,
+          "travel_time_saving_pct": 0.63,
+          "avg_co2_g": 956.95,
+          "co2_saving_pct": 0.27
+        }
+      },
+      "incident_affected_trips": {
+        "Static Shortest (Dijkstra)": {
+          "num_trips": 197,
+          "avg_travel_time_s": 864.33,
+          "travel_time_saving_pct": 0.0,
+          "avg_co2_g": 1061.99,
+          "co2_saving_pct": 0.0
+        },
+        "Reactive Real-Time": {
+          "num_trips": 197,
+          "avg_travel_time_s": 865.25,
+          "travel_time_saving_pct": -0.11,
+          "avg_co2_g": 1065.3,
+          "co2_saving_pct": -0.31
+        },
+        "FedTwin Eco-Routing (Proposed)": {
+          "num_trips": 197,
+          "avg_travel_time_s": 847.86,
+          "travel_time_saving_pct": 1.91,
+          "avg_co2_g": 1066.64,
+          "co2_saving_pct": -0.44
+        }
+      }
+    }
+  ]
+}

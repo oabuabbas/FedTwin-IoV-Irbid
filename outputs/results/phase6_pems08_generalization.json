@@ -1,0 +1,127 @@
+{
+  "dataset": "PEMS08 (California Highway District 8, 170 Loop Detectors, 62 Days)",
+  "unit": "mph",
+  "graph_stats": {
+    "num_nodes": 170,
+    "num_directed_edges": 548,
+    "num_zones": 4,
+    "num_cross_edges": 30,
+    "edge_cut_pct": 5.47,
+    "train_windows": 3566,
+    "val_windows": 3556,
+    "test_windows": 3557
+  },
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "total_runtime_seconds": 543.13,
+  "multiseed_benchmark": [
+    {
+      "model": "FedGRU (No Graph)",
+      "MAE_mean": 1.057,
+      "MAE_std": 0.001,
+      "RMSE_mean": 2.3013,
+      "RMSE_std": 0.0042,
+      "MAPE_mean": 1.98,
+      "comm_mb": 1.968,
+      "per_seed_MAE": [
+        1.058,
+        1.057,
+        1.056
+      ],
+      "paired_ttest_p": 0.08784
+    },
+    {
+      "model": "Standard FedAvg-GNN",
+      "MAE_mean": 1.0513,
+      "MAE_std": 0.0042,
+      "RMSE_mean": 2.29,
+      "RMSE_std": 0.0087,
+      "MAPE_mean": 1.973,
+      "comm_mb": 2.791,
+      "per_seed_MAE": [
+        1.048,
+        1.05,
+        1.056
+      ],
+      "paired_ttest_p": 1.52e-49
+    },
+    {
+      "model": "FedTCN-GNN (Dilated TCN)",
+      "MAE_mean": 1.0433,
+      "MAE_std": 0.0057,
+      "RMSE_mean": 2.2727,
+      "RMSE_std": 0.0087,
+      "MAPE_mean": 1.96,
+      "comm_mb": 6.17,
+      "per_seed_MAE": [
+        1.048,
+        1.037,
+        1.045
+      ],
+      "paired_ttest_p": 2.063e-79
+    },
+    {
+      "model": "FedTwin w/o Boundary",
+      "MAE_mean": 1.056,
+      "MAE_std": 0.003,
+      "RMSE_mean": 2.2967,
+      "RMSE_std": 0.0067,
+      "MAPE_mean": 1.973,
+      "comm_mb": 2.335,
+      "per_seed_MAE": [
+        1.053,
+        1.056,
+        1.059
+      ],
+      "paired_ttest_p": 0.3028
+    },
+    {
+      "model": "FedTwin-STGNN (Proposed)",
+      "MAE_mean": 1.056,
+      "MAE_std": 0.0026,
+      "RMSE_mean": 2.2953,
+      "RMSE_std": 0.0038,
+      "MAPE_mean": 1.973,
+      "comm_mb": 43.641,
+      "per_seed_MAE": [
+        1.055,
+        1.054,
+        1.059
+      ]
+    },
+    {
+      "model": "Centralized ST-GNN",
+      "MAE_mean": 1.057,
+      "MAE_std": 0.0046,
+      "RMSE_mean": 2.303,
+      "RMSE_std": 0.0079,
+      "MAPE_mean": 1.98,
+      "comm_mb": 19.4,
+      "per_seed_MAE": [
+        1.053,
+        1.056,
+        1.062
+      ],
+      "paired_ttest_p": 0.001122
+    }
+  ],
+  "cold_start_5pct_z0": {
+    "target_zone": 0,
+    "local_history_pct": 5,
+    "Local-Only ST-GNN": {
+      "target_zone_MAE_mph": 1.01,
+      "target_zone_RMSE_mph": 2.138,
+      "city_MAE_mph": 1.073
+    },
+    "Standard FedAvg-GNN": {
+      "target_zone_MAE_mph": 0.955,
+      "target_zone_RMSE_mph": 2.053,
+      "city_MAE_mph": 1.055
+    },
+    "FedTwin-STGNN (Proposed)": {
+      "target_zone_MAE_mph": 0.959,
+      "target_zone_RMSE_mph": 2.06,
+      "city_MAE_mph": 1.06
+    }
+  }
+}

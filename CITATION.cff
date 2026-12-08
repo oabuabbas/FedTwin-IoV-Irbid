@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use FedTwin-IoV, its calibrated Irbid SUMO/TomTom Digital Twin dataset, or the benchmark suite in your research, please cite it using these metadata."
+type: software
+title: "FedTwin-IoV: Privacy-Preserving Boundary-Aware Federated Spatio-Temporal Digital Twin for Sustainable Urban Mobility and Emergency Preemption in Irbid, Jordan"
+version: "1.0.0"
+date-released: "2026-12-08"
+authors:
+  - family-names: "Abu Abbass"
+    given-names: "Omar"
+    email: "omarabuabbas99@gmail.com"
+    affiliation: "M.Sc. Program in Data Science and Artificial Intelligence, Jadara University, Irbid, Jordan"
+repository-code: "https://github.com/oabuabbas/FedTwin-IoV-Irbid"
+url: "https://github.com/oabuabbas/FedTwin-IoV-Irbid"
+license: MIT
+keywords:
+  - "Federated Graph Neural Networks"
+  - "Urban Digital Twin"
+  - "Internet of Vehicles (IoV)"
+  - "Renyi Differential Privacy"
+  - "Spatial Fairness"
+  - "Predictive Eco-Routing"
+  - "Emergency Preemption"
+  - "Smart Sustainable Cities"
+  - "Irbid"

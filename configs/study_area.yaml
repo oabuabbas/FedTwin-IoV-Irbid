@@ -1,0 +1,50 @@
+project_name: "FedTwin-IoV: Irbid Al-Qasabah"
+study_area_name: "Irbid City (Al-Qasabah District)"
+crs_wgs84: "EPSG:4326"
+crs_projected: "EPSG:32636"
+
+bbox:
+  north: 32.5850
+  south: 32.5180
+  east: 35.8900
+  west: 35.8150
+
+arterial_highway_types:
+  - "motorway"
+  - "motorway_link"
+  - "trunk"
+  - "trunk_link"
+  - "primary"
+  - "primary_link"
+  - "secondary"
+  - "secondary_link"
+  - "tertiary"
+  - "tertiary_link"
+
+rsu_partitioning:
+  num_zones: 6
+  random_seed: 42
+  min_scc_nodes: 100
+
+landmarks:
+  "Downtown Irbid (Al-Tall)":
+    lat: 32.5556
+    lon: 35.8493
+    category: "Commercial Core"
+  "Yarmouk University":
+    lat: 32.5372
+    lon: 35.8555
+    category: "University Hub"
+  "Princess Basma Hospital":
+    lat: 32.5298
+    lon: 35.8293
+    category: "Medical / Emergency Hub"
+  "Al-Bariha":
+    lat: 32.5675
+    lon: 35.8312
+    category: "Residential / Northern Hub"
+
+paths:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  maps_dir: "outputs/maps"

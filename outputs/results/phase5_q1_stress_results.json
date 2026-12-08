@@ -1,0 +1,332 @@
+{
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "total_runtime_seconds": 1067.9,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "multiseed_benchmark_25pct": [
+    {
+      "model": "FedGRU (No Graph)",
+      "MAE_mean": 1.294,
+      "MAE_std": 0.0042,
+      "RMSE_mean": 1.804,
+      "RMSE_std": 0.0047,
+      "MAPE_mean": 5.34,
+      "MAPE_std": 0.017,
+      "comm_mb": 2.951,
+      "per_seed_MAE": [
+        1.291,
+        1.293,
+        1.299
+      ],
+      "paired_ttest_p_window_avg": 1.622e-137,
+      "wilcoxon_p_window_avg": 1.591e-46,
+      "paired_ttest_p_pooled": 0.0,
+      "t_statistic": -49.244
+    },
+    {
+      "model": "Standard FedAvg-GNN",
+      "MAE_mean": 1.289,
+      "MAE_std": 0.0095,
+      "RMSE_mean": 1.795,
+      "RMSE_std": 0.0101,
+      "MAPE_mean": 5.34,
+      "MAPE_std": 0.04,
+      "comm_mb": 4.186,
+      "per_seed_MAE": [
+        1.279,
+        1.29,
+        1.298
+      ],
+      "paired_ttest_p_window_avg": 1.685e-140,
+      "wilcoxon_p_window_avg": 1.591e-46,
+      "paired_ttest_p_pooled": 8.48e-321,
+      "t_statistic": -50.642
+    },
+    {
+      "model": "FedTCN-GNN (Dilated TCN)",
+      "MAE_mean": 1.278,
+      "MAE_std": 0.0066,
+      "RMSE_mean": 1.783,
+      "RMSE_std": 0.0061,
+      "MAPE_mean": 5.28,
+      "MAPE_std": 0.031,
+      "comm_mb": 9.255,
+      "per_seed_MAE": [
+        1.285,
+        1.272,
+        1.277
+      ],
+      "paired_ttest_p_window_avg": 3.328e-73,
+      "wilcoxon_p_window_avg": 1.096e-44,
+      "paired_ttest_p_pooled": 9.08e-179,
+      "t_statistic": -25.231
+    },
+    {
+      "model": "Local-Only ST-GNN",
+      "MAE_mean": 1.237,
+      "MAE_std": 0.0021,
+      "RMSE_mean": 1.734,
+      "RMSE_std": 0.0017,
+      "MAPE_mean": 5.11,
+      "MAPE_std": 0.01,
+      "comm_mb": 0.0,
+      "per_seed_MAE": [
+        1.235,
+        1.238,
+        1.239
+      ],
+      "paired_ttest_p_window_avg": 6.327e-116,
+      "wilcoxon_p_window_avg": 1.796e-46,
+      "paired_ttest_p_pooled": 3.406e-231,
+      "t_statistic": 39.994
+    },
+    {
+      "model": "FedTwin w/o Boundary",
+      "MAE_mean": 1.254,
+      "MAE_std": 0.0025,
+      "RMSE_mean": 1.753,
+      "RMSE_std": 0.0035,
+      "MAPE_mean": 5.18,
+      "MAPE_std": 0.012,
+      "comm_mb": 3.502,
+      "per_seed_MAE": [
+        1.252,
+        1.257,
+        1.254
+      ],
+      "paired_ttest_p_window_avg": 6.251e-23,
+      "wilcoxon_p_window_avg": 7.46e-20,
+      "paired_ttest_p_pooled": 3.373e-19,
+      "t_statistic": -10.821
+    },
+    {
+      "model": "FedTwin-STGNN (Proposed)",
+      "MAE_mean": 1.252,
+      "MAE_std": 0.0059,
+      "RMSE_mean": 1.75,
+      "RMSE_std": 0.0059,
+      "MAPE_mean": 5.17,
+      "MAPE_std": 0.026,
+      "comm_mb": 17.198,
+      "per_seed_MAE": [
+        1.25,
+        1.259,
+        1.248
+      ]
+    },
+    {
+      "model": "Centralized ST-GNN",
+      "MAE_mean": 1.258,
+      "MAE_std": 0.0029,
+      "RMSE_mean": 1.765,
+      "RMSE_std": 0.0036,
+      "MAPE_mean": 5.18,
+      "MAPE_std": 0.006,
+      "comm_mb": 288.0,
+      "per_seed_MAE": [
+        1.26,
+        1.26,
+        1.255
+      ],
+      "paired_ttest_p_window_avg": 2.546e-14,
+      "wilcoxon_p_window_avg": 3.777e-12,
+      "paired_ttest_p_pooled": 1.627e-33,
+      "t_statistic": -8.053
+    }
+  ],
+  "cold_start_new_rsu": [
+    {
+      "target_zone": 0,
+      "target_zone_name": "RSU-0 (Yarmouk Univ.)",
+      "local_history_pct": 5,
+      "local_train_windows": 28,
+      "Local-Only ST-GNN": {
+        "target_zone_MAE": 1.535,
+        "target_zone_RMSE": 1.991,
+        "target_zone_MAPE_pct": 7.62,
+        "city_MAE": 1.314
+      },
+      "Standard FedAvg-GNN": {
+        "target_zone_MAE": 1.148,
+        "target_zone_RMSE": 1.532,
+        "target_zone_MAPE_pct": 5.75,
+        "city_MAE": 1.298
+      },
+      "FedTwin-STGNN (Proposed)": {
+        "target_zone_MAE": 1.122,
+        "target_zone_RMSE": 1.513,
+        "target_zone_MAPE_pct": 5.53,
+        "city_MAE": 1.263
+      }
+    },
+    {
+      "target_zone": 0,
+      "target_zone_name": "RSU-0 (Yarmouk Univ.)",
+      "local_history_pct": 10,
+      "local_train_windows": 56,
+      "Local-Only ST-GNN": {
+        "target_zone_MAE": 1.436,
+        "target_zone_RMSE": 1.894,
+        "target_zone_MAPE_pct": 7.08,
+        "city_MAE": 1.299
+      },
+      "Standard FedAvg-GNN": {
+        "target_zone_MAE": 1.151,
+        "target_zone_RMSE": 1.534,
+        "target_zone_MAPE_pct": 5.76,
+        "city_MAE": 1.299
+      },
+      "FedTwin-STGNN (Proposed)": {
+        "target_zone_MAE": 1.121,
+        "target_zone_RMSE": 1.514,
+        "target_zone_MAPE_pct": 5.52,
+        "city_MAE": 1.261
+      }
+    },
+    {
+      "target_zone": 5,
+      "target_zone_name": "RSU-5 (North-East)",
+      "local_history_pct": 5,
+      "local_train_windows": 28,
+      "Local-Only ST-GNN": {
+        "target_zone_MAE": 1.804,
+        "target_zone_RMSE": 2.426,
+        "target_zone_MAPE_pct": 7.17,
+        "city_MAE": 1.338
+      },
+      "Standard FedAvg-GNN": {
+        "target_zone_MAE": 1.392,
+        "target_zone_RMSE": 1.967,
+        "target_zone_MAPE_pct": 5.47,
+        "city_MAE": 1.285
+      },
+      "FedTwin-STGNN (Proposed)": {
+        "target_zone_MAE": 1.395,
+        "target_zone_RMSE": 1.967,
+        "target_zone_MAPE_pct": 5.47,
+        "city_MAE": 1.267
+      }
+    },
+    {
+      "target_zone": 5,
+      "target_zone_name": "RSU-5 (North-East)",
+      "local_history_pct": 10,
+      "local_train_windows": 56,
+      "Local-Only ST-GNN": {
+        "target_zone_MAE": 1.743,
+        "target_zone_RMSE": 2.382,
+        "target_zone_MAPE_pct": 6.87,
+        "city_MAE": 1.325
+      },
+      "Standard FedAvg-GNN": {
+        "target_zone_MAE": 1.391,
+        "target_zone_RMSE": 1.965,
+        "target_zone_MAPE_pct": 5.46,
+        "city_MAE": 1.284
+      },
+      "FedTwin-STGNN (Proposed)": {
+        "target_zone_MAE": 1.398,
+        "target_zone_RMSE": 1.971,
+        "target_zone_MAPE_pct": 5.48,
+        "city_MAE": 1.269
+      }
+    }
+  ],
+  "cross_zone_incident_spillback_day5": [
+    {
+      "model": "Local-Only ST-GNN",
+      "day5_city_MAE": 1.236,
+      "day5_city_RMSE": 1.743,
+      "corridor_spillback_MAE": 2.253,
+      "corridor_spillback_RMSE": 3.859,
+      "corridor_spillback_MAPE_pct": 17.94,
+      "boundary_nodes_MAE": 4.455,
+      "boundary_nodes_RMSE": 6.359,
+      "num_affected_nodes": 57,
+      "num_boundary_nodes_z04": 7
+    },
+    {
+      "model": "Standard FedAvg-GNN",
+      "day5_city_MAE": 1.28,
+      "day5_city_RMSE": 1.795,
+      "corridor_spillback_MAE": 2.094,
+      "corridor_spillback_RMSE": 3.781,
+      "corridor_spillback_MAPE_pct": 16.19,
+      "boundary_nodes_MAE": 3.921,
+      "boundary_nodes_RMSE": 6.191,
+      "num_affected_nodes": 57,
+      "num_boundary_nodes_z04": 7
+    },
+    {
+      "model": "FedTwin w/o Boundary",
+      "day5_city_MAE": 1.253,
+      "day5_city_RMSE": 1.761,
+      "corridor_spillback_MAE": 2.198,
+      "corridor_spillback_RMSE": 3.813,
+      "corridor_spillback_MAPE_pct": 17.5,
+      "boundary_nodes_MAE": 4.33,
+      "boundary_nodes_RMSE": 6.293,
+      "num_affected_nodes": 57,
+      "num_boundary_nodes_z04": 7
+    },
+    {
+      "model": "FedTwin-STGNN (Proposed)",
+      "day5_city_MAE": 1.251,
+      "day5_city_RMSE": 1.759,
+      "corridor_spillback_MAE": 2.193,
+      "corridor_spillback_RMSE": 3.855,
+      "corridor_spillback_MAPE_pct": 16.81,
+      "boundary_nodes_MAE": 4.261,
+      "boundary_nodes_RMSE": 6.347,
+      "num_affected_nodes": 57,
+      "num_boundary_nodes_z04": 7
+    }
+  ],
+  "v2i_packet_loss_resilience": [
+    {
+      "packet_loss_pct": 0,
+      "day4_city_MAE": 1.25,
+      "day5_corridor_MAE": 2.193
+    },
+    {
+      "packet_loss_pct": 10,
+      "day4_city_MAE": 1.25,
+      "day5_corridor_MAE": 2.194
+    },
+    {
+      "packet_loss_pct": 25,
+      "day4_city_MAE": 1.25,
+      "day5_corridor_MAE": 2.194
+    },
+    {
+      "packet_loss_pct": 40,
+      "day4_city_MAE": 1.25,
+      "day5_corridor_MAE": 2.195
+    }
+  ],
+  "rsu_dropout_30pct": {
+    "MAE": 1.263,
+    "RMSE": 1.765,
+    "MAPE_pct": 5.21,
+    "comm_overhead_mb": 13.371
+  },
+  "cv2x_latency_budget": {
+    "control_cycle_ms": 300000.0,
+    "boundary_payload_bytes_per_step": 3648,
+    "boundary_payload_kb_per_step": 3.562,
+    "model_shared_payload_kb_per_rsu": 26.05,
+    "breakdown_ms": {
+      "v2i_cam_bsm_beacon_uplink_pc5": 15.0,
+      "rsu_temporal_encoding_edge_gpu": 1.2,
+      "rsu_to_rsu_boundary_sync_backhaul": 8.5,
+      "rsu_gat_inference_gpu_ms": 0.762,
+      "eco_routing_dijkstra_3241_edges": 4.2
+    },
+    "total_e2e_inference_cycle_ms": 29.66,
+    "cycle_utilization_pct": 0.0099
+  }
+}

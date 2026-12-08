@@ -1,0 +1,60 @@
+{
+  "project_name": "FedTwin-IoV: Irbid Al-Qasabah",
+  "study_area_name": "Irbid City (Al-Qasabah District)",
+  "bbox": {
+    "north": 32.585,
+    "south": 32.518,
+    "east": 35.89,
+    "west": 35.815
+  },
+  "crs_wgs84": "EPSG:4326",
+  "crs_projected": "EPSG:32636",
+  "full_network": {
+    "nodes": 7180,
+    "directed_edges": 17861,
+    "total_length_km": 1569.506,
+    "avg_total_degree": 4.975,
+    "avg_freeflow_speed_kph": 33.33,
+    "highway_class_counts": {
+      "residential": 14076,
+      "tertiary": 1267,
+      "primary": 999,
+      "secondary": 666,
+      "unclassified": 458,
+      "trunk": 186,
+      "primary_link": 88,
+      "tertiary_link": 50,
+      "secondary_link": 34,
+      "trunk_link": 29,
+      "living_street": 8
+    }
+  },
+  "arterial_extraction": {
+    "raw_arterial_nodes": 2554,
+    "raw_arterial_edges": 3321,
+    "largest_wcc_nodes": 2548,
+    "largest_wcc_edges": 3315,
+    "largest_scc_nodes": 2480,
+    "final_arterial_nodes": 2480,
+    "final_arterial_edges": 3241,
+    "component_mode": "largest_scc"
+  },
+  "arterial_network": {
+    "nodes": 2480,
+    "directed_edges": 3241,
+    "total_length_km": 225.084,
+    "avg_total_degree": 2.614,
+    "avg_freeflow_speed_kph": 47.15,
+    "highway_class_counts": {
+      "tertiary": 1256,
+      "primary": 970,
+      "secondary": 649,
+      "trunk": 179,
+      "primary_link": 79,
+      "tertiary_link": 46,
+      "secondary_link": 33,
+      "trunk_link": 27,
+      "unclassified": 2
+    }
+  }
+}

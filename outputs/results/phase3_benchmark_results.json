@@ -1,0 +1,527 @@
+{
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "total_runtime_seconds": 801.89,
+  "dataset_shape": [
+    1152,
+    2480,
+    4
+  ],
+  "split_windows": {
+    "train": 561,
+    "val": 273,
+    "test": 273
+  },
+  "main_benchmark_25pct": [
+    {
+      "name": "Persistence (Last IoV)",
+      "num_params": 0,
+      "train_seconds": 0.0,
+      "inference_ms_per_window": 0.05,
+      "comm_overhead_mb": 0.0,
+      "MAE": 1.58,
+      "RMSE": 2.192,
+      "MAPE_pct": 6.47,
+      "horizon_MAE": [
+        1.573,
+        1.583,
+        1.584,
+        1.583
+      ],
+      "horizon_RMSE": [
+        2.184,
+        2.192,
+        2.195,
+        2.195
+      ]
+    },
+    {
+      "name": "Centralized ST-GNN",
+      "num_params": 7332,
+      "train_seconds": 26.64,
+      "inference_ms_per_window": 0.869,
+      "comm_overhead_mb": 288.0,
+      "best_val_MAE": 1.332,
+      "val_mae_curve": [
+        1.648,
+        1.613,
+        1.543,
+        1.411,
+        1.419,
+        1.384,
+        1.35,
+        1.346,
+        1.347,
+        1.34,
+        1.338,
+        1.332,
+        1.333,
+        1.333,
+        1.332,
+        1.332
+      ],
+      "MAE": 1.257,
+      "RMSE": 1.763,
+      "MAPE_pct": 5.18,
+      "horizon_MAE": [
+        1.255,
+        1.256,
+        1.259,
+        1.259
+      ],
+      "horizon_RMSE": [
+        1.761,
+        1.759,
+        1.764,
+        1.766
+      ]
+    },
+    {
+      "name": "Local-Only ST-GNN",
+      "num_params": 7332,
+      "shared_params": 6080,
+      "train_seconds": 29.08,
+      "inference_ms_per_window": 0.708,
+      "comm_overhead_mb": 0.0,
+      "best_val_MAE": 1.3,
+      "val_mae_curve": [
+        1.629,
+        1.563,
+        1.453,
+        1.391,
+        1.341,
+        1.326,
+        1.323,
+        1.311,
+        1.305,
+        1.301,
+        1.301,
+        1.3
+      ],
+      "MAE": 1.234,
+      "RMSE": 1.731,
+      "MAPE_pct": 5.09,
+      "horizon_MAE": [
+        1.234,
+        1.233,
+        1.235,
+        1.234
+      ],
+      "horizon_RMSE": [
+        1.731,
+        1.73,
+        1.732,
+        1.731
+      ]
+    },
+    {
+      "name": "FedGRU (No Graph)",
+      "num_params": 5124,
+      "shared_params": 5124,
+      "train_seconds": 26.63,
+      "inference_ms_per_window": 0.638,
+      "comm_overhead_mb": 2.951,
+      "best_val_MAE": 1.367,
+      "val_mae_curve": [
+        1.647,
+        1.619,
+        1.541,
+        1.448,
+        1.429,
+        1.419,
+        1.391,
+        1.374,
+        1.368,
+        1.367,
+        1.367,
+        1.367
+      ],
+      "MAE": 1.293,
+      "RMSE": 1.802,
+      "MAPE_pct": 5.34,
+      "horizon_MAE": [
+        1.289,
+        1.293,
+        1.294,
+        1.295
+      ],
+      "horizon_RMSE": [
+        1.799,
+        1.803,
+        1.806,
+        1.803
+      ]
+    },
+    {
+      "name": "Standard FedAvg-GNN",
+      "num_params": 7268,
+      "shared_params": 7268,
+      "train_seconds": 28.82,
+      "inference_ms_per_window": 0.67,
+      "comm_overhead_mb": 4.186,
+      "best_val_MAE": 1.352,
+      "val_mae_curve": [
+        1.645,
+        1.592,
+        1.485,
+        1.438,
+        1.402,
+        1.386,
+        1.378,
+        1.36,
+        1.354,
+        1.353,
+        1.353,
+        1.352
+      ],
+      "MAE": 1.278,
+      "RMSE": 1.786,
+      "MAPE_pct": 5.28,
+      "horizon_MAE": [
+        1.274,
+        1.28,
+        1.278,
+        1.281
+      ],
+      "horizon_RMSE": [
+        1.783,
+        1.786,
+        1.787,
+        1.788
+      ]
+    },
+    {
+      "name": "FedTwin-STGNN (Proposed)",
+      "num_params": 7921,
+      "shared_params": 6669,
+      "train_seconds": 32.27,
+      "inference_ms_per_window": 0.733,
+      "comm_overhead_mb": 17.198,
+      "best_val_MAE": 1.318,
+      "val_mae_curve": [
+        1.617,
+        1.517,
+        1.436,
+        1.373,
+        1.349,
+        1.337,
+        1.333,
+        1.324,
+        1.321,
+        1.318,
+        1.322,
+        1.321
+      ],
+      "MAE": 1.249,
+      "RMSE": 1.747,
+      "MAPE_pct": 5.15,
+      "horizon_MAE": [
+        1.246,
+        1.25,
+        1.25,
+        1.251
+      ],
+      "horizon_RMSE": [
+        1.745,
+        1.746,
+        1.748,
+        1.75
+      ]
+    }
+  ],
+  "ablation_study_25pct": [
+    {
+      "name": "FedTwin-STGNN (Proposed)",
+      "num_params": 7921,
+      "shared_params": 6669,
+      "train_seconds": 32.27,
+      "inference_ms_per_window": 0.733,
+      "comm_overhead_mb": 17.198,
+      "best_val_MAE": 1.318,
+      "val_mae_curve": [
+        1.617,
+        1.517,
+        1.436,
+        1.373,
+        1.349,
+        1.337,
+        1.333,
+        1.324,
+        1.321,
+        1.318,
+        1.322,
+        1.321
+      ],
+      "MAE": 1.249,
+      "RMSE": 1.747,
+      "MAPE_pct": 5.15,
+      "horizon_MAE": [
+        1.246,
+        1.25,
+        1.25,
+        1.251
+      ],
+      "horizon_RMSE": [
+        1.745,
+        1.746,
+        1.748,
+        1.75
+      ]
+    },
+    {
+      "name": "FedGRU (No Graph)",
+      "num_params": 5124,
+      "shared_params": 5124,
+      "train_seconds": 26.63,
+      "inference_ms_per_window": 0.638,
+      "comm_overhead_mb": 2.951,
+      "best_val_MAE": 1.367,
+      "val_mae_curve": [
+        1.647,
+        1.619,
+        1.541,
+        1.448,
+        1.429,
+        1.419,
+        1.391,
+        1.374,
+        1.368,
+        1.367,
+        1.367,
+        1.367
+      ],
+      "MAE": 1.293,
+      "RMSE": 1.802,
+      "MAPE_pct": 5.34,
+      "horizon_MAE": [
+        1.289,
+        1.293,
+        1.294,
+        1.295
+      ],
+      "horizon_RMSE": [
+        1.799,
+        1.803,
+        1.806,
+        1.803
+      ]
+    },
+    {
+      "name": "w/o Boundary Exchange",
+      "num_params": 7332,
+      "shared_params": 6080,
+      "train_seconds": 30.21,
+      "inference_ms_per_window": 0.694,
+      "comm_overhead_mb": 3.502,
+      "best_val_MAE": 1.322,
+      "val_mae_curve": [
+        1.628,
+        1.567,
+        1.458,
+        1.4,
+        1.362,
+        1.341,
+        1.343,
+        1.323,
+        1.322,
+        1.324,
+        1.324,
+        1.322
+      ],
+      "MAE": 1.254,
+      "RMSE": 1.751,
+      "MAPE_pct": 5.17,
+      "horizon_MAE": [
+        1.252,
+        1.255,
+        1.255,
+        1.254
+      ],
+      "horizon_RMSE": [
+        1.749,
+        1.75,
+        1.753,
+        1.752
+      ]
+    },
+    {
+      "name": "w/o Personalized Head",
+      "num_params": 7921,
+      "shared_params": 7921,
+      "train_seconds": 33.05,
+      "inference_ms_per_window": 0.734,
+      "comm_overhead_mb": 17.919,
+      "best_val_MAE": 1.361,
+      "val_mae_curve": [
+        1.631,
+        1.558,
+        1.455,
+        1.421,
+        1.407,
+        1.39,
+        1.383,
+        1.375,
+        1.368,
+        1.362,
+        1.361,
+        1.361
+      ],
+      "MAE": 1.288,
+      "RMSE": 1.794,
+      "MAPE_pct": 5.32,
+      "horizon_MAE": [
+        1.283,
+        1.293,
+        1.288,
+        1.291
+      ],
+      "horizon_RMSE": [
+        1.789,
+        1.797,
+        1.794,
+        1.798
+      ]
+    }
+  ],
+  "sensor_outage_transfer": [
+    {
+      "model": "Local-Only ST-GNN",
+      "city_MAE": 1.267,
+      "core_outage_MAE": 1.14,
+      "core_outage_RMSE": 1.528,
+      "core_outage_MAPE_pct": 5.23
+    },
+    {
+      "model": "Standard FedAvg-GNN",
+      "city_MAE": 1.321,
+      "core_outage_MAE": 1.197,
+      "core_outage_RMSE": 1.602,
+      "core_outage_MAPE_pct": 5.52
+    },
+    {
+      "model": "FedTwin-STGNN (Proposed)",
+      "city_MAE": 1.292,
+      "core_outage_MAE": 1.166,
+      "core_outage_RMSE": 1.562,
+      "core_outage_MAPE_pct": 5.34
+    }
+  ],
+  "penetration_sensitivity": [
+    {
+      "penetration_pct": 10,
+      "Local-Only": {
+        "MAE": 1.283,
+        "RMSE": 1.794,
+        "MAPE_pct": 5.29
+      },
+      "FedAvg-GNN": {
+        "MAE": 1.355,
+        "RMSE": 1.883,
+        "MAPE_pct": 5.59
+      },
+      "FedTwin-STGNN": {
+        "MAE": 1.306,
+        "RMSE": 1.819,
+        "MAPE_pct": 5.38
+      }
+    },
+    {
+      "penetration_pct": 25,
+      "Local-Only": {
+        "MAE": 1.243,
+        "RMSE": 1.742,
+        "MAPE_pct": 5.13
+      },
+      "FedAvg-GNN": {
+        "MAE": 1.288,
+        "RMSE": 1.797,
+        "MAPE_pct": 5.34
+      },
+      "FedTwin-STGNN": {
+        "MAE": 1.26,
+        "RMSE": 1.761,
+        "MAPE_pct": 5.19
+      }
+    },
+    {
+      "penetration_pct": 50,
+      "Local-Only": {
+        "MAE": 1.219,
+        "RMSE": 1.709,
+        "MAPE_pct": 5.03
+      },
+      "FedAvg-GNN": {
+        "MAE": 1.25,
+        "RMSE": 1.747,
+        "MAPE_pct": 5.18
+      },
+      "FedTwin-STGNN": {
+        "MAE": 1.229,
+        "RMSE": 1.719,
+        "MAPE_pct": 5.07
+      }
+    },
+    {
+      "penetration_pct": 75,
+      "Local-Only": {
+        "MAE": 1.209,
+        "RMSE": 1.696,
+        "MAPE_pct": 4.99
+      },
+      "FedAvg-GNN": {
+        "MAE": 1.235,
+        "RMSE": 1.729,
+        "MAPE_pct": 5.11
+      },
+      "FedTwin-STGNN": {
+        "MAE": 1.219,
+        "RMSE": 1.707,
+        "MAPE_pct": 5.03
+      }
+    },
+    {
+      "penetration_pct": 100,
+      "Local-Only": {
+        "MAE": 1.201,
+        "RMSE": 1.687,
+        "MAPE_pct": 4.97
+      },
+      "FedAvg-GNN": {
+        "MAE": 1.225,
+        "RMSE": 1.715,
+        "MAPE_pct": 5.08
+      },
+      "FedTwin-STGNN": {
+        "MAE": 1.211,
+        "RMSE": 1.697,
+        "MAPE_pct": 5.0
+      }
+    }
+  ],
+  "privacy_tradeoff": [
+    {
+      "dp_sigma": 0.0,
+      "MAE": 1.26,
+      "RMSE": 1.761,
+      "MAPE_pct": 5.19
+    },
+    {
+      "dp_sigma": 0.01,
+      "MAE": 1.258,
+      "RMSE": 1.758,
+      "MAPE_pct": 5.18
+    },
+    {
+      "dp_sigma": 0.05,
+      "MAE": 1.258,
+      "RMSE": 1.758,
+      "MAPE_pct": 5.19
+    },
+    {
+      "dp_sigma": 0.1,
+      "MAE": 1.258,
+      "RMSE": 1.758,
+      "MAPE_pct": 5.19
+    }
+  ]
+}

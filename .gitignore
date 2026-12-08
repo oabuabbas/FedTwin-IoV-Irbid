@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+*.pyc
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+data/sumo/out_*.xml
+data/sumo/*.rou.alt.xml
+data/sumo/traci_*.xml
+data/sumo/tmp_*
+paper/
+cache/

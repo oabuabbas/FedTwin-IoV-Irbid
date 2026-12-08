@@ -1,0 +1,192 @@
+{
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "total_runtime_seconds": 595.43,
+  "seeds": [
+    42,
+    123,
+    2026
+  ],
+  "k_sensitivity": [
+    {
+      "K": 4,
+      "num_cross_edges": 44,
+      "edge_cut_pct": 1.36,
+      "paired_ttest_p_fedtwin_vs_fedavg": 1.987e-92,
+      "models": {
+        "FedTwin-STGNN (Proposed)": {
+          "MAE_mean": 1.2387,
+          "MAE_std": 0.004,
+          "RMSE_mean": 1.7357,
+          "RMSE_std": 0.0035,
+          "MAPE_mean": 5.107,
+          "comm_mb": 12.04,
+          "train_seconds_mean": 32.65,
+          "inference_ms_per_window_mean": 0.7,
+          "per_seed_MAE": [
+            1.235,
+            1.243,
+            1.238
+          ],
+          "day5_corridor_MAE": 2.559,
+          "day5_corridor_MAPE_pct": 21.09,
+          "jains_fairness_inv_mae": 0.9825,
+          "per_zone_MAE_seed42": [
+            1.037,
+            1.135,
+            1.454,
+            1.345
+          ]
+        },
+        "Standard FedAvg-GNN": {
+          "MAE_mean": 1.254,
+          "MAE_std": 0.0017,
+          "RMSE_mean": 1.7563,
+          "RMSE_std": 0.0025,
+          "MAPE_mean": 5.167,
+          "comm_mb": 2.791,
+          "train_seconds_mean": 27.99,
+          "inference_ms_per_window_mean": 0.705,
+          "per_seed_MAE": [
+            1.253,
+            1.256,
+            1.253
+          ],
+          "day5_corridor_MAE": 2.409,
+          "day5_corridor_MAPE_pct": 19.28,
+          "jains_fairness_inv_mae": 0.9792,
+          "per_zone_MAE_seed42": [
+            1.036,
+            1.136,
+            1.49,
+            1.382
+          ]
+        }
+      }
+    },
+    {
+      "K": 6,
+      "num_cross_edges": 62,
+      "edge_cut_pct": 1.91,
+      "paired_ttest_p_fedtwin_vs_fedavg": 3.748e-128,
+      "models": {
+        "FedTwin-STGNN (Proposed)": {
+          "MAE_mean": 1.2233,
+          "MAE_std": 0.0104,
+          "RMSE_mean": 1.7197,
+          "RMSE_std": 0.007,
+          "MAPE_mean": 5.043,
+          "comm_mb": 17.198,
+          "train_seconds_mean": 34.7,
+          "inference_ms_per_window_mean": 0.713,
+          "per_seed_MAE": [
+            1.215,
+            1.235,
+            1.22
+          ],
+          "day5_corridor_MAE": 2.395,
+          "day5_corridor_MAPE_pct": 19.1,
+          "jains_fairness_inv_mae": 0.978,
+          "per_zone_MAE_seed42": [
+            1.063,
+            1.01,
+            1.306,
+            1.54,
+            1.031,
+            1.308
+          ]
+        },
+        "Standard FedAvg-GNN": {
+          "MAE_mean": 1.2687,
+          "MAE_std": 0.004,
+          "RMSE_mean": 1.769,
+          "RMSE_std": 0.0046,
+          "MAPE_mean": 5.253,
+          "comm_mb": 4.186,
+          "train_seconds_mean": 28.66,
+          "inference_ms_per_window_mean": 0.704,
+          "per_seed_MAE": [
+            1.264,
+            1.271,
+            1.271
+          ],
+          "day5_corridor_MAE": 2.33,
+          "day5_corridor_MAPE_pct": 18.56,
+          "jains_fairness_inv_mae": 0.9752,
+          "per_zone_MAE_seed42": [
+            1.083,
+            1.044,
+            1.368,
+            1.625,
+            1.063,
+            1.365
+          ]
+        }
+      }
+    },
+    {
+      "K": 8,
+      "num_cross_edges": 73,
+      "edge_cut_pct": 2.25,
+      "paired_ttest_p_fedtwin_vs_fedavg": 3.316e-117,
+      "models": {
+        "FedTwin-STGNN (Proposed)": {
+          "MAE_mean": 1.225,
+          "MAE_std": 0.0062,
+          "RMSE_mean": 1.7217,
+          "RMSE_std": 0.004,
+          "MAPE_mean": 5.053,
+          "comm_mb": 20.848,
+          "train_seconds_mean": 37.37,
+          "inference_ms_per_window_mean": 0.708,
+          "per_seed_MAE": [
+            1.22,
+            1.232,
+            1.223
+          ],
+          "day5_corridor_MAE": 2.469,
+          "day5_corridor_MAPE_pct": 19.95,
+          "jains_fairness_inv_mae": 0.983,
+          "per_zone_MAE_seed42": [
+            1.533,
+            1.141,
+            1.311,
+            1.363,
+            1.068,
+            1.02,
+            1.198,
+            1.038
+          ]
+        },
+        "Standard FedAvg-GNN": {
+          "MAE_mean": 1.2573,
+          "MAE_std": 0.0021,
+          "RMSE_mean": 1.759,
+          "RMSE_std": 0.003,
+          "MAPE_mean": 5.19,
+          "comm_mb": 5.582,
+          "train_seconds_mean": 29.31,
+          "inference_ms_per_window_mean": 0.762,
+          "per_seed_MAE": [
+            1.255,
+            1.259,
+            1.258
+          ],
+          "day5_corridor_MAE": 2.369,
+          "day5_corridor_MAPE_pct": 18.9,
+          "jains_fairness_inv_mae": 0.9796,
+          "per_zone_MAE_seed42": [
+            1.618,
+            1.138,
+            1.369,
+            1.42,
+            1.083,
+            1.042,
+            1.209,
+            1.051
+          ]
+        }
+      }
+    }
+  ]
+}

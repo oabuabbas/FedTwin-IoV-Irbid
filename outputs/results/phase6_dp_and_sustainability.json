@@ -1,0 +1,149 @@
+{
+  "formal_dp_accounting": {
+    "mechanism": "Gaussian Mechanism via Renyi Differential Privacy (Mironov 2017)",
+    "boundary_dim": 8,
+    "raw_tanh_l2_replace_sensitivity": 5.6569,
+    "unit_clip_addrem_sensitivity": 1.0,
+    "unit_clip_replace_sensitivity": 2.0,
+    "delta": 1e-05,
+    "empirical_noise_sweep": [
+      {
+        "dp_sigma": 0.0,
+        "MAE": 1.26,
+        "RMSE": 1.761,
+        "MAPE_pct": 5.19
+      },
+      {
+        "dp_sigma": 0.01,
+        "MAE": 1.258,
+        "RMSE": 1.758,
+        "MAPE_pct": 5.18,
+        "delta": 1e-05,
+        "vehicle_level_m10_1step_eps": 97.985,
+        "vehicle_level_m20_1step_eps": 36.493,
+        "vehicle_level_m20_10rounds_eps": 200.871,
+        "node_level_unitclip_1step_eps": 5479.853,
+        "optimal_rdp_order_alpha": 1.05
+      },
+      {
+        "dp_sigma": 0.05,
+        "MAE": 1.258,
+        "RMSE": 1.758,
+        "MAPE_pct": 5.19,
+        "delta": 1e-05,
+        "vehicle_level_m10_1step_eps": 11.597,
+        "vehicle_level_m20_1step_eps": 5.299,
+        "vehicle_level_m20_10rounds_eps": 20.174,
+        "node_level_unitclip_1step_eps": 295.971,
+        "optimal_rdp_order_alpha": 1.24
+      },
+      {
+        "dp_sigma": 0.1,
+        "MAE": 1.258,
+        "RMSE": 1.758,
+        "MAPE_pct": 5.19,
+        "delta": 1e-05,
+        "vehicle_level_m10_1step_eps": 5.299,
+        "vehicle_level_m20_1step_eps": 2.524,
+        "vehicle_level_m20_10rounds_eps": 8.837,
+        "node_level_unitclip_1step_eps": 97.985,
+        "optimal_rdp_order_alpha": 1.48
+      }
+    ],
+    "analytical_target_budgets": [
+      {
+        "target_epsilon": 1.0,
+        "delta": 1e-05,
+        "sigma_node_1step_unitclip": 4.9006,
+        "sigma_node_10rounds_unitclip": 15.4969,
+        "sigma_veh_m20_10rounds": 0.7748
+      },
+      {
+        "target_epsilon": 3.0,
+        "delta": 1e-05,
+        "sigma_node_1step_unitclip": 1.6977,
+        "sigma_node_10rounds_unitclip": 5.3685,
+        "sigma_veh_m20_10rounds": 0.2684
+      },
+      {
+        "target_epsilon": 8.0,
+        "delta": 1e-05,
+        "sigma_node_1step_unitclip": 0.6903,
+        "sigma_node_10rounds_unitclip": 2.1831,
+        "sigma_veh_m20_10rounds": 0.1092
+      }
+    ]
+  },
+  "annualized_irbid_sustainability": {
+    "assumptions": {
+      "baseline_daily_co2_kg": 85745.6,
+      "annual_baseline_co2_tons": 31297.14,
+      "co2_kg_per_liter_gasoline": 2.31,
+      "jordan_fuel_price_jod_per_liter": 0.9,
+      "jod_to_usd": 1.4104,
+      "social_cost_of_carbon_usd_per_ton": 51.0
+    },
+    "pareto_annualized_impact": [
+      {
+        "eco_weight_co2": 0.0,
+        "co2_saving_pct": 0.33,
+        "travel_time_delta_pct": -0.05,
+        "annual_co2_abated_tons": 103.28,
+        "annual_fuel_saved_liters": 44710.0,
+        "annual_fuel_savings_jod": 40239.0,
+        "annual_fuel_savings_usd": 56753.0,
+        "annual_social_carbon_value_usd": 5267.0
+      },
+      {
+        "eco_weight_co2": 0.15,
+        "co2_saving_pct": 0.6,
+        "travel_time_delta_pct": -0.14,
+        "annual_co2_abated_tons": 187.78,
+        "annual_fuel_saved_liters": 81291.0,
+        "annual_fuel_savings_jod": 73162.0,
+        "annual_fuel_savings_usd": 103188.0,
+        "annual_social_carbon_value_usd": 9577.0
+      },
+      {
+        "eco_weight_co2": 0.3,
+        "co2_saving_pct": 0.83,
+        "travel_time_delta_pct": -0.25,
+        "annual_co2_abated_tons": 259.77,
+        "annual_fuel_saved_liters": 112453.0,
+        "annual_fuel_savings_jod": 101208.0,
+        "annual_fuel_savings_usd": 142743.0,
+        "annual_social_carbon_value_usd": 13248.0
+      },
+      {
+        "eco_weight_co2": 0.5,
+        "co2_saving_pct": 1.19,
+        "travel_time_delta_pct": -0.59,
+        "annual_co2_abated_tons": 372.44,
+        "annual_fuel_saved_liters": 161228.0,
+        "annual_fuel_savings_jod": 145105.0,
+        "annual_fuel_savings_usd": 204656.0,
+        "annual_social_carbon_value_usd": 18994.0
+      }
+    ],
+    "cloud_uplink_savings": {
+      "centralized_mb_per_cycle": 288.0,
+      "fedtwin_mb_per_cycle": 17.198,
+      "reduction_pct": 94.03,
+      "annual_saved_gb_daily_retrain": 98.84
+    },
+    "un_sdg_alignment": [
+      {
+        "sdg": "SDG 9 (Industry, Innovation & Infrastructure)",
+        "verified_evidence": "94.0% uplink reduction (288.0 -> 17.198 MB/cycle, 98.84 GB/yr saved); 29.66 ms E2E C-V2X inference; -26.9% Cold-Start RSU error."
+      },
+      {
+        "sdg": "SDG 11 (Sustainable Cities & Communities)",
+        "verified_evidence": "Digital Twin of 2,480-node Irbid Al-Qasabah network (2.40% TomTom MAPE); +3.57% legacy vehicle delay spillover reduction; up to 196.3s (16.04%, mean 72.6s / 7.39%) ambulance response time saved across 6 Irbid Al-Qasabah general/emergency hospital complexes."
+      },
+      {
+        "sdg": "SDG 13 (Climate Action)",
+        "verified_evidence": "0.60%-1.19% network-wide CO2 abatement across Irbid baseline (187.8-372.4 tCO2/yr, up to 161,228 L fuel/yr saved without fleet electrification)."
+      }
+    ]
+  }
+}

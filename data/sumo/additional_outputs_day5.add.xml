@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<additional><edgeData id="traffic_5min_day5" freq="300" file="out_edgedata_day5.xml" excludeEmpty="true" /><edgeData id="emissions_5min_day5" type="emissions" freq="300" file="out_emissions_day5.xml" excludeEmpty="true" /></additional>

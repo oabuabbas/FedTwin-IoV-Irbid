@@ -1,0 +1,33 @@
+{
+  "title": "FedTwin-IoV: Privacy-Preserving Boundary-Aware Federated Spatio-Temporal Digital Twin for Sustainable Urban Mobility and Emergency Preemption in Irbid, Jordan",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "creators": [
+    {
+      "name": "Abu Abbass, Omar",
+      "affiliation": "M.Sc. Program in Data Science and Artificial Intelligence, Jadara University, Irbid, Jordan"
+    }
+  ],
+  "description": "Reproducible software, calibrated TomTom Orbis v2 + SUMO-HBEFA3 urban Digital Twin of Irbid City (Al-Qasabah District, Jordan; 2,480 nodes, 3,241 directed edges, K=6 contiguous RSU zones), boundary-aware Federated Spatio-Temporal Graph Neural Network (FedTwin-STGNN) with unit-clipped Renyi Differential Privacy, Byzantine boundary spoofing defense, 6-hospital closed-loop TraCI emergency preemption and eco-routing benchmark, zero-shot weekday-to-Friday transfer, and external California PEMS08 generalization benchmark.",
+  "keywords": [
+    "Federated Graph Neural Networks",
+    "Urban Digital Twin",
+    "Internet of Vehicles",
+    "Renyi Differential Privacy",
+    "Spatial Fairness",
+    "Predictive Eco-Routing",
+    "Emergency Preemption",
+    "SUMO",
+    "Smart Sustainable Cities",
+    "Irbid, Jordan"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/oabuabbas/FedTwin-IoV-Irbid",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}

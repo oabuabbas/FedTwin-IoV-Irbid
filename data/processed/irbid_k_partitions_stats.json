@@ -1,0 +1,121 @@
+{
+  "partitions": [
+    {
+      "K": 4,
+      "num_nodes": 2480,
+      "num_directed_edges": 3241,
+      "num_cross_zone_edges": 44,
+      "edge_cut_pct": 1.36,
+      "num_boundary_nodes": 81,
+      "boundary_payload_kb_per_step": 2.531,
+      "min_zone_nodes": 534,
+      "max_zone_nodes": 732,
+      "zone_size_cv": 0.1173,
+      "max_rsu_radius_km": 2.963,
+      "mean_rsu_radius_km": 2.777,
+      "mean_node_to_hub_km": 1.283,
+      "rsu_hub_indices": [
+        2328,
+        151,
+        521,
+        480
+      ],
+      "zone_node_counts": [
+        732,
+        534,
+        586,
+        628
+      ],
+      "per_zone_max_radius_km": [
+        2.963,
+        2.909,
+        2.681,
+        2.556
+      ]
+    },
+    {
+      "K": 6,
+      "num_nodes": 2480,
+      "num_directed_edges": 3241,
+      "num_cross_zone_edges": 62,
+      "edge_cut_pct": 1.91,
+      "num_boundary_nodes": 114,
+      "boundary_payload_kb_per_step": 3.562,
+      "min_zone_nodes": 383,
+      "max_zone_nodes": 501,
+      "zone_size_cv": 0.0986,
+      "max_rsu_radius_km": 4.082,
+      "mean_rsu_radius_km": 2.646,
+      "mean_node_to_hub_km": 1.015,
+      "rsu_hub_indices": [
+        151,
+        2340,
+        2228,
+        1744,
+        312,
+        2028
+      ],
+      "zone_node_counts": [
+        389,
+        383,
+        387,
+        405,
+        415,
+        501
+      ],
+      "per_zone_max_radius_km": [
+        2.909,
+        2.736,
+        4.082,
+        1.782,
+        2.656,
+        1.711
+      ]
+    },
+    {
+      "K": 8,
+      "num_nodes": 2480,
+      "num_directed_edges": 3241,
+      "num_cross_zone_edges": 73,
+      "edge_cut_pct": 2.25,
+      "num_boundary_nodes": 132,
+      "boundary_payload_kb_per_step": 4.125,
+      "min_zone_nodes": 197,
+      "max_zone_nodes": 385,
+      "zone_size_cv": 0.2052,
+      "max_rsu_radius_km": 2.655,
+      "mean_rsu_radius_km": 2.006,
+      "mean_node_to_hub_km": 0.888,
+      "rsu_hub_indices": [
+        1744,
+        2151,
+        2236,
+        480,
+        2329,
+        1538,
+        2291,
+        53
+      ],
+      "zone_node_counts": [
+        384,
+        280,
+        266,
+        385,
+        283,
+        305,
+        197,
+        380
+      ],
+      "per_zone_max_radius_km": [
+        1.782,
+        1.43,
+        2.274,
+        2.13,
+        2.032,
+        2.332,
+        1.414,
+        2.655
+      ]
+    }
+  ]
+}

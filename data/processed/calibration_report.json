@@ -1,0 +1,110 @@
+{
+  "mode": "real_api",
+  "calibration_status": "calibrated_with_real_api",
+  "real_csv": "data\\raw\\tomtom_orbis_diurnal_profile.csv",
+  "num_matched_edge_hours": 432,
+  "num_probes_defined": 18,
+  "metrics": {
+    "mae_kph": 1.454,
+    "rmse_kph": 2.603,
+    "mape_pct": 8.53
+  },
+  "hourly_metrics": {
+    "hourly_mae_kph": 0.64,
+    "hourly_rmse_kph": 0.829,
+    "hourly_mape_pct": 2.4,
+    "pearson_r": 0.8992
+  },
+  "mean_sumo_probe_speed_kph": 27.89,
+  "mean_real_probe_speed_kph": 27.47,
+  "hourly_tomtom_kph": [
+    28.59,
+    28.59,
+    28.59,
+    28.59,
+    28.53,
+    28.26,
+    28.0,
+    27.81,
+    27.81,
+    27.82,
+    27.53,
+    27.15,
+    26.84,
+    26.71,
+    26.22,
+    25.62,
+    25.52,
+    25.72,
+    26.36,
+    27.03,
+    27.47,
+    27.64,
+    28.32,
+    28.51
+  ],
+  "hourly_sumo_kph": [
+    28.46,
+    28.27,
+    28.16,
+    28.2,
+    28.14,
+    28.15,
+    28.31,
+    27.74,
+    27.65,
+    27.92,
+    27.94,
+    27.89,
+    27.75,
+    27.89,
+    27.49,
+    27.37,
+    27.14,
+    27.33,
+    27.65,
+    27.86,
+    27.92,
+    27.92,
+    28.19,
+    28.01
+  ],
+  "zone_comparison": [
+    {
+      "zone_id": 0,
+      "zone_name": "RSU-0 (Yarmouk University)",
+      "tomtom_mean_kph": 23.14,
+      "sumo_mean_kph": 23.23
+    },
+    {
+      "zone_id": 1,
+      "zone_name": "RSU-1 (Al-Bariha)",
+      "tomtom_mean_kph": 23.25,
+      "sumo_mean_kph": 22.85
+    },
+    {
+      "zone_id": 2,
+      "zone_name": "RSU-2 (East)",
+      "tomtom_mean_kph": 27.62,
+      "sumo_mean_kph": 28.24
+    },
+    {
+      "zone_id": 3,
+      "zone_name": "RSU-3 (South-East)",
+      "tomtom_mean_kph": 36.52,
+      "sumo_mean_kph": 35.98
+    },
+    {
+      "zone_id": 4,
+      "zone_name": "RSU-4 (Downtown Irbid)",
+      "tomtom_mean_kph": 23.63,
+      "sumo_mean_kph": 25.4
+    },
+    {
+      "zone_id": 5,
+      "zone_name": "RSU-5 (North-East)",
+      "tomtom_mean_kph": 30.63,
+      "sumo_mean_kph": 31.63
+    }
+  ]
+}

@@ -1,0 +1,350 @@
+{
+  "per_horizon_metrics": [
+    {
+      "horizon_min": 5,
+      "MAE": 1.246,
+      "RMSE": 1.745,
+      "MAPE_pct": 5.14
+    },
+    {
+      "horizon_min": 10,
+      "MAE": 1.25,
+      "RMSE": 1.746,
+      "MAPE_pct": 5.16
+    },
+    {
+      "horizon_min": 15,
+      "MAE": 1.25,
+      "RMSE": 1.748,
+      "MAPE_pct": 5.15
+    },
+    {
+      "horizon_min": 20,
+      "MAE": 1.251,
+      "RMSE": 1.75,
+      "MAPE_pct": 5.15
+    }
+  ],
+  "per_rsu_spatial_fairness": {
+    "city_MAE": 1.249,
+    "city_RMSE": 1.747,
+    "city_MAPE_pct": 5.15,
+    "best_zone_MAE": 1.033,
+    "worst_zone_MAE": 1.59,
+    "worst_to_best_ratio": 1.539,
+    "jains_fairness_inv_mae": 0.9766,
+    "jains_fairness_accuracy": 0.999992,
+    "zones": [
+      {
+        "zone": 0,
+        "district_name": "RSU-0 (Yarmouk University)",
+        "short_name": "Yarmouk",
+        "num_nodes": 389,
+        "mean_true_speed_kph": 21.43,
+        "MAE": 1.075,
+        "RMSE": 1.455,
+        "MAPE_pct": 5.26,
+        "horizon_MAE": [
+          1.073,
+          1.075,
+          1.075,
+          1.078
+        ],
+        "horizon_RMSE": [
+          1.45,
+          1.454,
+          1.454,
+          1.462
+        ]
+      },
+      {
+        "zone": 1,
+        "district_name": "RSU-1 (Al-Bariha)",
+        "short_name": "Al-Bariha",
+        "num_nodes": 383,
+        "mean_true_speed_kph": 20.42,
+        "MAE": 1.033,
+        "RMSE": 1.421,
+        "MAPE_pct": 5.14,
+        "horizon_MAE": [
+          1.028,
+          1.032,
+          1.034,
+          1.038
+        ],
+        "horizon_RMSE": [
+          1.411,
+          1.423,
+          1.421,
+          1.43
+        ]
+      },
+      {
+        "zone": 2,
+        "district_name": "RSU-2 (East)",
+        "short_name": "East Irbid",
+        "num_nodes": 387,
+        "mean_true_speed_kph": 27.11,
+        "MAE": 1.353,
+        "RMSE": 1.885,
+        "MAPE_pct": 5.18,
+        "horizon_MAE": [
+          1.353,
+          1.354,
+          1.355,
+          1.353
+        ],
+        "horizon_RMSE": [
+          1.887,
+          1.88,
+          1.887,
+          1.885
+        ]
+      },
+      {
+        "zone": 3,
+        "district_name": "RSU-3 (South-East)",
+        "short_name": "South-East",
+        "num_nodes": 405,
+        "mean_true_speed_kph": 30.5,
+        "MAE": 1.59,
+        "RMSE": 2.189,
+        "MAPE_pct": 5.41,
+        "horizon_MAE": [
+          1.585,
+          1.594,
+          1.59,
+          1.592
+        ],
+        "horizon_RMSE": [
+          2.187,
+          2.186,
+          2.192,
+          2.193
+        ]
+      },
+      {
+        "zone": 4,
+        "district_name": "RSU-4 (Downtown Irbid)",
+        "short_name": "Downtown",
+        "num_nodes": 415,
+        "mean_true_speed_kph": 23.98,
+        "MAE": 1.063,
+        "RMSE": 1.427,
+        "MAPE_pct": 4.57,
+        "horizon_MAE": [
+          1.061,
+          1.063,
+          1.062,
+          1.065
+        ],
+        "horizon_RMSE": [
+          1.426,
+          1.426,
+          1.425,
+          1.431
+        ]
+      },
+      {
+        "zone": 5,
+        "district_name": "RSU-5 (North-East)",
+        "short_name": "North-East",
+        "num_nodes": 501,
+        "mean_true_speed_kph": 26.48,
+        "MAE": 1.349,
+        "RMSE": 1.903,
+        "MAPE_pct": 5.32,
+        "horizon_MAE": [
+          1.346,
+          1.351,
+          1.348,
+          1.349
+        ],
+        "horizon_RMSE": [
+          1.902,
+          1.904,
+          1.904,
+          1.899
+        ]
+      }
+    ]
+  },
+  "strong_dp_pareto_sweep": [
+    {
+      "dp_sigma": 0.0,
+      "unit_clipped": false,
+      "eps_1step_m20": null,
+      "eps_10rd_m20": null,
+      "optimal_alpha": null,
+      "day4_city_MAE": 1.249,
+      "day4_city_RMSE": 1.747,
+      "day4_city_MAPE_pct": 5.15,
+      "day5_corridor_MAE": 2.214,
+      "day5_border_MAE": 4.327
+    },
+    {
+      "dp_sigma": 0.0,
+      "unit_clipped": true,
+      "eps_1step_m20": null,
+      "eps_10rd_m20": null,
+      "optimal_alpha": null,
+      "day4_city_MAE": 1.249,
+      "day4_city_RMSE": 1.747,
+      "day4_city_MAPE_pct": 5.15,
+      "day5_corridor_MAE": 2.216,
+      "day5_border_MAE": 4.341
+    },
+    {
+      "dp_sigma": 0.05,
+      "unit_clipped": true,
+      "eps_1step_m20": 5.299,
+      "eps_10rd_m20": 20.174,
+      "optimal_alpha": 2.52,
+      "day4_city_MAE": 1.249,
+      "day4_city_RMSE": 1.747,
+      "day4_city_MAPE_pct": 5.15,
+      "day5_corridor_MAE": 2.216,
+      "day5_border_MAE": 4.3404
+    },
+    {
+      "dp_sigma": 0.1,
+      "unit_clipped": true,
+      "eps_1step_m20": 2.524,
+      "eps_10rd_m20": 8.837,
+      "optimal_alpha": 4.03,
+      "day4_city_MAE": 1.249,
+      "day4_city_RMSE": 1.747,
+      "day4_city_MAPE_pct": 5.15,
+      "day5_corridor_MAE": 2.216,
+      "day5_border_MAE": 4.3406
+    },
+    {
+      "dp_sigma": 0.27,
+      "unit_clipped": true,
+      "eps_1step_m20": 0.906,
+      "eps_10rd_m20": 2.982,
+      "optimal_alpha": 9.19,
+      "day4_city_MAE": 1.2494,
+      "day4_city_RMSE": 1.7476,
+      "day4_city_MAPE_pct": 5.15,
+      "day5_corridor_MAE": 2.2156,
+      "day5_border_MAE": 4.3406
+    },
+    {
+      "dp_sigma": 0.5,
+      "unit_clipped": true,
+      "eps_1step_m20": 0.485,
+      "eps_10rd_m20": 1.567,
+      "optimal_alpha": 16.17,
+      "day4_city_MAE": 1.25,
+      "day4_city_RMSE": 1.748,
+      "day4_city_MAPE_pct": 5.15,
+      "day5_corridor_MAE": 2.2154,
+      "day5_border_MAE": 4.336
+    },
+    {
+      "dp_sigma": 0.78,
+      "unit_clipped": true,
+      "eps_1step_m20": 0.31,
+      "eps_10rd_m20": 0.993,
+      "optimal_alpha": 24.67,
+      "day4_city_MAE": 1.251,
+      "day4_city_RMSE": 1.749,
+      "day4_city_MAPE_pct": 5.16,
+      "day5_corridor_MAE": 2.215,
+      "day5_border_MAE": 4.3328
+    },
+    {
+      "dp_sigma": 1.0,
+      "unit_clipped": true,
+      "eps_1step_m20": 0.241,
+      "eps_10rd_m20": 0.771,
+      "optimal_alpha": 31.35,
+      "day4_city_MAE": 1.252,
+      "day4_city_RMSE": 1.75,
+      "day4_city_MAPE_pct": 5.16,
+      "day5_corridor_MAE": 2.2134,
+      "day5_border_MAE": 4.3212
+    },
+    {
+      "dp_sigma": 2.0,
+      "unit_clipped": true,
+      "eps_1step_m20": 0.12,
+      "eps_10rd_m20": 0.382,
+      "optimal_alpha": 61.7,
+      "day4_city_MAE": 1.257,
+      "day4_city_RMSE": 1.7568,
+      "day4_city_MAPE_pct": 5.18,
+      "day5_corridor_MAE": 2.2108,
+      "day5_border_MAE": 4.285
+    },
+    {
+      "dp_sigma": 5.0,
+      "unit_clipped": true,
+      "eps_1step_m20": 0.048,
+      "eps_10rd_m20": 0.152,
+      "optimal_alpha": 152.74,
+      "day4_city_MAE": 1.2708,
+      "day4_city_RMSE": 1.7756,
+      "day4_city_MAPE_pct": 5.24,
+      "day5_corridor_MAE": 2.1844,
+      "day5_border_MAE": 4.0708
+    }
+  ],
+  "edge_hardware_footprint": {
+    "total_params_per_rsu": 7921,
+    "shared_backbone_params": 6669,
+    "personalized_params": 1252,
+    "fp32_kib": 30.94,
+    "fp32_kb_si": 31.68,
+    "fp16_kib": 15.47,
+    "mean_rsu_mflops_per_window": 39.907,
+    "max_rsu_mflops_per_window": 48.362,
+    "single_rsu4_cpu_inference_ms": 3.36,
+    "all_6_rsu_seq_cpu_inference_ms": 17.73,
+    "per_zone_ops": [
+      {
+        "zone": 0,
+        "nodes": 389,
+        "edges": 474,
+        "macs_per_window": 18776000,
+        "mflops_per_window": 37.552
+      },
+      {
+        "zone": 1,
+        "nodes": 383,
+        "edges": 509,
+        "macs_per_window": 18488544,
+        "mflops_per_window": 36.977
+      },
+      {
+        "zone": 2,
+        "nodes": 387,
+        "edges": 518,
+        "macs_per_window": 18687040,
+        "mflops_per_window": 37.374
+      },
+      {
+        "zone": 3,
+        "nodes": 405,
+        "edges": 568,
+        "macs_per_window": 19555072,
+        "mflops_per_window": 39.11
+      },
+      {
+        "zone": 4,
+        "nodes": 415,
+        "edges": 508,
+        "macs_per_window": 20033152,
+        "mflops_per_window": 40.066
+      },
+      {
+        "zone": 5,
+        "nodes": 501,
+        "edges": 602,
+        "macs_per_window": 24181184,
+        "mflops_per_window": 48.362
+      }
+    ]
+  }
+}

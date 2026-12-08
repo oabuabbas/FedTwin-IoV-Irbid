@@ -1,0 +1,149 @@
+{
+  "byzantine_spoofing_tests": [
+    {
+      "scope": "Single Compromised Hub (RSU-4 Downtown)",
+      "compromised_zones": [
+        4
+      ],
+      "num_victim_gateways": 13,
+      "results": [
+        {
+          "attack_key": "clean",
+          "attack_name": "Clean Baseline",
+          "defense_mode": "FedTwin Protected (Unit-Clip + Gate)",
+          "receiver_unit_clip": true,
+          "day4_city_MAE": 1.249,
+          "victim_gateway_MAE": 1.271,
+          "day5_corridor_MAE": 2.216
+        },
+        {
+          "attack_key": "sign_flip",
+          "attack_name": "Sign-Flip Spoofing (-c_u)",
+          "defense_mode": "Unprotected Receiver (No Clip)",
+          "receiver_unit_clip": false,
+          "day4_city_MAE": 1.249,
+          "victim_gateway_MAE": 1.279,
+          "day5_corridor_MAE": 2.22
+        },
+        {
+          "attack_key": "sign_flip",
+          "attack_name": "Sign-Flip Spoofing (-c_u)",
+          "defense_mode": "FedTwin Protected (Unit-Clip + Gate)",
+          "receiver_unit_clip": true,
+          "day4_city_MAE": 1.249,
+          "victim_gateway_MAE": 1.279,
+          "day5_corridor_MAE": 2.22
+        },
+        {
+          "attack_key": "gaussian_jam_sigma5",
+          "attack_name": "Gaussian Jamming (sigma=5.0)",
+          "defense_mode": "Unprotected Receiver (No Clip)",
+          "receiver_unit_clip": false,
+          "day4_city_MAE": 1.2533,
+          "victim_gateway_MAE": 1.927,
+          "day5_corridor_MAE": 2.1967
+        },
+        {
+          "attack_key": "gaussian_jam_sigma5",
+          "attack_name": "Gaussian Jamming (sigma=5.0)",
+          "defense_mode": "FedTwin Protected (Unit-Clip + Gate)",
+          "receiver_unit_clip": true,
+          "day4_city_MAE": 1.249,
+          "victim_gateway_MAE": 1.2807,
+          "day5_corridor_MAE": 2.218
+        },
+        {
+          "attack_key": "magnitude_10x",
+          "attack_name": "10x Magnitude Spoofing (10*sign)",
+          "defense_mode": "Unprotected Receiver (No Clip)",
+          "receiver_unit_clip": false,
+          "day4_city_MAE": 1.255,
+          "victim_gateway_MAE": 1.9,
+          "day5_corridor_MAE": 2.128
+        },
+        {
+          "attack_key": "magnitude_10x",
+          "attack_name": "10x Magnitude Spoofing (10*sign)",
+          "defense_mode": "FedTwin Protected (Unit-Clip + Gate)",
+          "receiver_unit_clip": true,
+          "day4_city_MAE": 1.249,
+          "victim_gateway_MAE": 1.273,
+          "day5_corridor_MAE": 2.216
+        }
+      ]
+    },
+    {
+      "scope": "Coordinated 2-RSU Attack (RSU-0 + RSU-4, 33% RSUs)",
+      "compromised_zones": [
+        0,
+        4
+      ],
+      "num_victim_gateways": 15,
+      "results": [
+        {
+          "attack_key": "clean",
+          "attack_name": "Clean Baseline",
+          "defense_mode": "FedTwin Protected (Unit-Clip + Gate)",
+          "receiver_unit_clip": true,
+          "day4_city_MAE": 1.249,
+          "victim_gateway_MAE": 1.214,
+          "day5_corridor_MAE": 2.216
+        },
+        {
+          "attack_key": "sign_flip",
+          "attack_name": "Sign-Flip Spoofing (-c_u)",
+          "defense_mode": "Unprotected Receiver (No Clip)",
+          "receiver_unit_clip": false,
+          "day4_city_MAE": 1.25,
+          "victim_gateway_MAE": 1.238,
+          "day5_corridor_MAE": 2.224
+        },
+        {
+          "attack_key": "sign_flip",
+          "attack_name": "Sign-Flip Spoofing (-c_u)",
+          "defense_mode": "FedTwin Protected (Unit-Clip + Gate)",
+          "receiver_unit_clip": true,
+          "day4_city_MAE": 1.25,
+          "victim_gateway_MAE": 1.238,
+          "day5_corridor_MAE": 2.223
+        },
+        {
+          "attack_key": "gaussian_jam_sigma5",
+          "attack_name": "Gaussian Jamming (sigma=5.0)",
+          "defense_mode": "Unprotected Receiver (No Clip)",
+          "receiver_unit_clip": false,
+          "day4_city_MAE": 1.257,
+          "victim_gateway_MAE": 1.9813,
+          "day5_corridor_MAE": 2.1837
+        },
+        {
+          "attack_key": "gaussian_jam_sigma5",
+          "attack_name": "Gaussian Jamming (sigma=5.0)",
+          "defense_mode": "FedTwin Protected (Unit-Clip + Gate)",
+          "receiver_unit_clip": true,
+          "day4_city_MAE": 1.2493,
+          "victim_gateway_MAE": 1.235,
+          "day5_corridor_MAE": 2.2193
+        },
+        {
+          "attack_key": "magnitude_10x",
+          "attack_name": "10x Magnitude Spoofing (10*sign)",
+          "defense_mode": "Unprotected Receiver (No Clip)",
+          "receiver_unit_clip": false,
+          "day4_city_MAE": 1.261,
+          "victim_gateway_MAE": 2.08,
+          "day5_corridor_MAE": 2.07
+        },
+        {
+          "attack_key": "magnitude_10x",
+          "attack_name": "10x Magnitude Spoofing (10*sign)",
+          "defense_mode": "FedTwin Protected (Unit-Clip + Gate)",
+          "receiver_unit_clip": true,
+          "day4_city_MAE": 1.249,
+          "victim_gateway_MAE": 1.213,
+          "day5_corridor_MAE": 2.217
+        }
+      ]
+    }
+  ]
+}
