@@ -8,10 +8,12 @@
   <img src="https://img.shields.io/badge/PEMS08-170%20Sensors%20Verified-2563EB?style=for-the-badge" alt="PEMS08" />
   <img src="https://img.shields.io/badge/Refs-39%20Verified%20(2012--2026)-7C3AED?style=for-the-badge" alt="39 References" />
   <img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License" />
+  <a href="https://doi.org/10.5281/zenodo.24972648"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24972648.svg" alt="Zenodo DOI" /></a>
 </p>
 
 **Author:** Omar Abu Abbass — M.Sc. Program in Data Science & Artificial Intelligence, **Jadara University**, Irbid, Jordan  
-**Repository:** [https://github.com/oabuabbas/FedTwin-IoV-Irbid](https://github.com/oabuabbas/FedTwin-IoV-Irbid)
+**Repository:** [https://github.com/oabuabbas/FedTwin-IoV-Irbid](https://github.com/oabuabbas/FedTwin-IoV-Irbid)  
+**Archived DOI:** [https://doi.org/10.5281/zenodo.24972648](https://doi.org/10.5281/zenodo.24972648) (Concept DOI: `10.5281/zenodo.24972647`)
 
 A Q1/IEEE-ready **Urban Mobility Digital Twin** and **Boundary-Aware Personalized Federated Spatio-Temporal Graph Neural Network (`FedTwin-STGNN`)** validated on the arterial road network of **Irbid City (Al-Qasabah District), Jordan**, and externally verified on **California `PEMS08` (`170` freeway loop detectors)**.
 

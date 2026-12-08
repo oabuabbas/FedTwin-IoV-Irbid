@@ -3,6 +3,7 @@ message: "If you use FedTwin-IoV, its calibrated Irbid SUMO/TomTom Digital Twin 
 type: software
 title: "FedTwin-IoV: Privacy-Preserving Boundary-Aware Federated Spatio-Temporal Digital Twin for Sustainable Urban Mobility and Emergency Preemption in Irbid, Jordan"
 version: "1.0.0"
+doi: "10.5281/zenodo.24972648"
 date-released: "2026-12-08"
 authors:
   - family-names: "Abu Abbass"
