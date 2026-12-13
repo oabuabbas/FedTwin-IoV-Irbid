@@ -34,7 +34,8 @@ A Q1/IEEE-ready **Urban Mobility Digital Twin** and **Boundary-Aware Personalize
 | **Byzantine RSU Spoofing Defense** | Under coordinated `33%` RSU attack (`RSU-0 + RSU-4`), receiver unit-clip + gate cuts $10\times$ spoofing from `2.080 → 1.213 km/h` (**`-41.7%`**) and jamming `1.981 → 1.235 km/h` | [`phase6_byzantine_security.json`](outputs/results/phase6_byzantine_security.json) |
 | **Partitioning Granularity ($K \in \{4,6,8\}$)** | **`K = 6` optimal sweet spot:** lowest Day-4 MAE (**`1.2233 ± 0.0104`** vs `1.2387` / `1.2250`), lowest Day-5 spillback (**`2.395 km/h`**), lowest zone CV (`0.099`) | [`phase6_k_sensitivity_results.json`](outputs/results/phase6_k_sensitivity_results.json) |
 | **Zero-Shot Friday & California `PEMS08`** | Zero-shot Friday **`1.352 km/h`** (**`-20.66%`** vs Persistence `1.704`); `PEMS08` (`170` sensors) **`1.0560 ± 0.0026 mph`** (beats Centralized `1.0570`, $p=1.12\times 10^{-3}$; `-5.05%` Cold-Start) | [`phase6_friday_zeroshot.json`](outputs/results/phase6_friday_zeroshot.json), [`phase6_pems08_generalization.json`](outputs/results/phase6_pems08_generalization.json) |
-| **TraCI Control, 6 Hospitals & SDGs** | `+1.97%` IoV & **`+3.57%` legacy delay spillover**; saves up to **`196.3 s` (`16.04%`)** across **6 hospital complexes** (`72.6 s` mean); abates **`187.8–372.4 tCO2/yr`** (`73k–145k JOD/yr`) | [`phase5_closed_loop_emergency.json`](outputs/results/phase5_closed_loop_emergency.json) |
+| **Architecture & $d_b$ Sensitivity** | Outperforms `FedST-Transformer` (`1.2523` vs `1.2543`, $p=2.02\times 10^{-6}$) at **`2.67×` smaller size** (`30.94` vs `82.52 KiB`) & **`4.38×` faster CPU** (`3.14` vs `13.77 ms`); $d_b=8$ optimal (`3.56 KB/step`) over `4/16/32` | [`phase7_journal_baselines.json`](outputs/results/phase7_journal_baselines.json) |
+| **TraCI Control, 130-TLS Green-Wave & SDGs** | `+1.97%` IoV & **`+3.57%` legacy delay spillover**; **130-TLS V2I Green-Wave** cuts 6-hospital ambulance time **`-23.08%` (`-320.5 s`, up to `-58.61%`)**, signal wait **`-96.2%`**, & civilian delay **`-4.99%`**; **`187.8–372.4 tCO2/yr`** | [`phase5_closed_loop_emergency.json`](outputs/results/phase5_closed_loop_emergency.json), [`phase7_greenwave_preemption.json`](outputs/results/phase7_greenwave_preemption.json) |
 
 ---
 
@@ -48,6 +49,10 @@ A Q1/IEEE-ready **Urban Mobility Digital Twin** and **Boundary-Aware Personalize
 | :---: | :---: |
 | <img src="outputs/maps/fig16_dp_pareto_and_zone_fairness.png" width="100%" /> | <img src="outputs/maps/fig15_closed_loop_and_ambulance.png" width="100%" /> |
 
+| 130-TLS Microscopic V2I Green-Wave Preemption (`fig18`) | `FedST-Transformer` & Bottleneck $d_b$ Pareto (`fig19`) |
+| :---: | :---: |
+| <img src="outputs/maps/fig18_greenwave_signal_preemption.png" width="100%" /> | <img src="outputs/maps/fig19_transformer_and_db_pareto.png" width="100%" /> |
+
 ---
 
 ## Repository Structure
@@ -59,12 +64,12 @@ IRBID_ROUTS/
 │   └── traffic_probes.json              # 18 TomTom Orbis arterial corridor probes (3 per RSU)
 ├── data/
 │   ├── raw/                             # OSM GraphML/GeoJSON & TomTom Monday/Friday CSV profiles
-│   ├── sumo/                            # Calibrated SUMO network, routes, detectors, HBEFA3 speeds
+│   ├── sumo/                            # Calibrated SUMO network, 130-TLS signalized net, HBEFA3 speeds
 │   └── processed/                       # FedGraph .npz, 4-day IoV bundle, Day-5 spillback, K=4/6/8 .npz
 ├── outputs/
-│   ├── maps/                            # 18 publication-grade 300-DPI figures (fig0..fig17) + HTML twins
+│   ├── maps/                            # 20 publication-grade 300-DPI figures (fig0..fig19) + HTML twins
 │   ├── models/                          # Trained 6-RSU checkpoint (fedtwin_stgnn_irbid.pt)
-│   └── results/                         # Verified JSON results (Phases 3, 5, 6, Friday, PEMS08, Byzantine)
+│   └── results/                         # Verified JSON results (Phases 3, 5, 6, 7, Friday, PEMS08, Byzantine)
 └── src/
     ├── phase1_gis/                      # OSMnx extraction, contiguous RSU partitioning, GIS maps
     ├── phase2_digital_twin/             # TomTom Orbis v2 client, SUMO builder & calibration
@@ -72,6 +77,7 @@ IRBID_ROUTS/
     ├── phase4_visuals/                  # 300-DPI hero GIS & XAI/routing visualizations
     ├── phase5_q1_upgrades/              # Day-5 spillback, Colab Q1 stress suite, closed-loop TraCI
     ├── phase6_paper/                    # Formal RDP, SDG ROI, Strong-DP, Byzantine, K-sens, Friday & PEMS08
+    ├── phase7_journal/                  # 130-TLS Green-Wave TraCI preemption, FedST-Transformer & d_b sweep
     └── system/                          # CPU inference & eco-routing engine (FedTwinEngine)
 ```
 
@@ -92,12 +98,17 @@ python src/phase6_paper/compute_dp_and_sustainability.py
 python src/phase6_paper/run_q1_deep_diagnostics.py
 python src/phase6_paper/run_byzantine_spoofing_test.py
 python src/phase6_paper/run_friday_zeroshot_transfer.py
+
+# Phase 7: Microscopic 130-TLS V2I Green-Wave Hospital Preemption
+python src/phase7_journal/run_greenwave_preemption.py
+python src/phase7_journal/visualize_phase7.py
 ```
 
 ### 2. Cloud GPU Benchmarks (Google Colab Tesla T4)
 * `scripts/run_phase5_colab.py` — 3-seed Irbid statistical tests, cold-start, spillback, & 40% V2I packet loss
 * `scripts/run_k_sensitivity_colab.py` — 3-seed $K \in \{4, 6, 8\}$ partitioning granularity sensitivity
 * `scripts/run_pems08_colab.py` — External 3-seed California `PEMS08` (`170` loop detectors) generalization
+* `scripts/run_phase7_colab.py` — 3-seed `FedST-Transformer` vs. `FedTwin-STGNN` & $d_b \in \{4, 8, 16, 32\}$ ablation
 
 ---
 
