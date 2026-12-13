@@ -10,7 +10,7 @@
       "affiliation": "M.Sc. Program in Data Science and Artificial Intelligence, Jadara University, Irbid, Jordan"
     }
   ],
-  "description": "Reproducible software, calibrated TomTom Orbis v2 + SUMO-HBEFA3 urban Digital Twin of Irbid City (Al-Qasabah District, Jordan; 2,480 nodes, 3,241 directed edges, K=6 contiguous RSU zones), boundary-aware Federated Spatio-Temporal Graph Neural Network (FedTwin-STGNN) with unit-clipped Renyi Differential Privacy, Byzantine boundary spoofing defense, 6-hospital closed-loop TraCI emergency preemption and eco-routing benchmark, zero-shot weekday-to-Friday transfer, and external California PEMS08 generalization benchmark.",
+  "description": "Reproducible software, calibrated TomTom Orbis v2 + SUMO-HBEFA3 urban Digital Twin of Irbid City (Al-Qasabah District, Jordan; 2,480 nodes, 3,241 directed edges, 130 signalized intersections, SRTM 3D elevation, K=6 contiguous RSU zones), boundary-aware Federated Spatio-Temporal Graph Neural Network (FedTwin-STGNN) with unit-clipped Renyi Differential Privacy, Byzantine boundary spoofing defense, traffic-safe (3s yellow + 1s all-red) 6-hospital V2I Green-Wave preemption, 3D EV regenerative eco-routing, zero-shot Friday transfer, FedST-Transformer & d_b sensitivity ablations, and external California PEMS08 + sparse-25% PEMS04 generalization benchmarks.",
   "keywords": [
     "Federated Graph Neural Networks",
     "Urban Digital Twin",

@@ -5,17 +5,17 @@
   <img src="https://img.shields.io/badge/PyTorch-FedTwin--STGNN-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/Digital%20Twin-Eclipse%20SUMO%201.29-059669?style=for-the-badge" alt="SUMO" />
   <img src="https://img.shields.io/badge/Anchoring-TomTom%20Orbis%20v2-DF1B12?style=for-the-badge" alt="TomTom Orbis" />
-  <img src="https://img.shields.io/badge/PEMS08-170%20Sensors%20Verified-2563EB?style=for-the-badge" alt="PEMS08" />
-  <img src="https://img.shields.io/badge/Refs-39%20Verified%20(2012--2026)-7C3AED?style=for-the-badge" alt="39 References" />
+  <img src="https://img.shields.io/badge/PEMS04%20%26%2008-Dual%20Real%20Benchmarks-2563EB?style=for-the-badge" alt="PEMS04 and PEMS08" />
+  <img src="https://img.shields.io/badge/Refs-53%20Verified%20(2012--2026)-7C3AED?style=for-the-badge" alt="53 References" />
   <img src="https://img.shields.io/badge/License-MIT-10B981?style=for-the-badge" alt="MIT License" />
-  <a href="https://doi.org/10.5281/zenodo.24972648"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24972648.svg" alt="Zenodo DOI" /></a>
+  <a href="https://doi.org/10.5281/zenodo.24972647"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24972647.svg" alt="Zenodo Concept DOI" /></a>
 </p>
 
 **Author:** Omar Abu Abbass — M.Sc. Program in Data Science & Artificial Intelligence, **Jadara University**, Irbid, Jordan  
 **Repository:** [https://github.com/oabuabbas/FedTwin-IoV-Irbid](https://github.com/oabuabbas/FedTwin-IoV-Irbid)  
-**Archived DOI:** [https://doi.org/10.5281/zenodo.24972648](https://doi.org/10.5281/zenodo.24972648) (Concept DOI: `10.5281/zenodo.24972647`)
+**Archived DOI:** [https://doi.org/10.5281/zenodo.24972647](https://doi.org/10.5281/zenodo.24972647) (Concept DOI — latest release; `v1.0.0`: `10.5281/zenodo.24972648`)
 
-A Q1/IEEE-ready **Urban Mobility Digital Twin** and **Boundary-Aware Personalized Federated Spatio-Temporal Graph Neural Network (`FedTwin-STGNN`)** validated on the arterial road network of **Irbid City (Al-Qasabah District), Jordan**, and externally verified on **California `PEMS08` (`170` freeway loop detectors)**.
+A Q1/IEEE-ready **Urban Mobility Digital Twin** and **Boundary-Aware Personalized Federated Spatio-Temporal Graph Neural Network (`FedTwin-STGNN`)** validated on the arterial road network of **Irbid City (Al-Qasabah District), Jordan**, and externally verified on **California `PEMS08` (`170` sensors)** and **sparse-25% California `PEMS04` (`307` sensors)**.
 
 <p align="center">
   <img src="outputs/maps/fig0_fedtwin_system_architecture.png" width="96%" alt="FedTwin-IoV Four-Tier System Architecture" />
@@ -34,8 +34,10 @@ A Q1/IEEE-ready **Urban Mobility Digital Twin** and **Boundary-Aware Personalize
 | **Byzantine RSU Spoofing Defense** | Under coordinated `33%` RSU attack (`RSU-0 + RSU-4`), receiver unit-clip + gate cuts $10\times$ spoofing from `2.080 → 1.213 km/h` (**`-41.7%`**) and jamming `1.981 → 1.235 km/h` | [`phase6_byzantine_security.json`](outputs/results/phase6_byzantine_security.json) |
 | **Partitioning Granularity ($K \in \{4,6,8\}$)** | **`K = 6` optimal sweet spot:** lowest Day-4 MAE (**`1.2233 ± 0.0104`** vs `1.2387` / `1.2250`), lowest Day-5 spillback (**`2.395 km/h`**), lowest zone CV (`0.099`) | [`phase6_k_sensitivity_results.json`](outputs/results/phase6_k_sensitivity_results.json) |
 | **Zero-Shot Friday & California `PEMS08`** | Zero-shot Friday **`1.352 km/h`** (**`-20.66%`** vs Persistence `1.704`); `PEMS08` (`170` sensors) **`1.0560 ± 0.0026 mph`** (beats Centralized `1.0570`, $p=1.12\times 10^{-3}$; `-5.05%` Cold-Start) | [`phase6_friday_zeroshot.json`](outputs/results/phase6_friday_zeroshot.json), [`phase6_pems08_generalization.json`](outputs/results/phase6_pems08_generalization.json) |
+| **External California `PEMS04` (25% Sparse)** | `307` sensors, `K=6`: **`1.7263 ± 0.0021 mph`** MAE, beats Centralized (`1.7323`, $p=3.41\times 10^{-33}$, `-51.3%` comm.); **`-5.29%` Cold-Start Z0** (`1.267 → 1.200 mph`) | [`phase8_pems04_sparse_generalization.json`](outputs/results/phase8_pems04_sparse_generalization.json) |
 | **Architecture & $d_b$ Sensitivity** | Outperforms `FedST-Transformer` (`1.2523` vs `1.2543`, $p=2.02\times 10^{-6}$) at **`2.67×` smaller size** (`30.94` vs `82.52 KiB`) & **`4.38×` faster CPU** (`3.14` vs `13.77 ms`); $d_b=8$ optimal (`3.56 KB/step`) over `4/16/32` | [`phase7_journal_baselines.json`](outputs/results/phase7_journal_baselines.json) |
-| **TraCI Control, 130-TLS Green-Wave & SDGs** | `+1.97%` IoV & **`+3.57%` legacy delay spillover**; **130-TLS V2I Green-Wave** cuts 6-hospital ambulance time **`-23.08%` (`-320.5 s`, up to `-58.61%`)**, signal wait **`-96.2%`**, & civilian delay **`-4.99%`**; **`187.8–372.4 tCO2/yr`** | [`phase5_closed_loop_emergency.json`](outputs/results/phase5_closed_loop_emergency.json), [`phase7_greenwave_preemption.json`](outputs/results/phase7_greenwave_preemption.json) |
+| **Traffic-Safe 130-TLS Green-Wave & Conflict** | **`3s Yellow + 1s All-Red`** (`39` cycles, **`0` collisions**): cuts 6-hospital time **`-23.16%` (`-321.0 s`, up to `-58.71%`)**, signal wait **`-98.0%`** (`5.0 s`), civilian delay **`-6.10%`** (`n=2,090`), & 2-amb conflict **`0 s` wait** | [`phase8_safe_greenwave.json`](outputs/results/phase8_safe_greenwave.json), [`phase5_closed_loop_emergency.json`](outputs/results/phase5_closed_loop_emergency.json) |
+| **Real 3D SRTM Elevation & EV Energy** | Elevation **`466–700 m` ASL** (`26.23%` links $>3\%$ grade, `40.6%` Downtown); **`-1.22%` net EV Wh** vs Static (`-0.54%` vs Flat Eco, `12.81%` regen); **`29.5–118.1 MWh/yr`** (`+187.8–372.4 tCO2/yr` ICE) | [`phase8_3d_elevation_ev.json`](outputs/results/phase8_3d_elevation_ev.json) |
 
 ---
 
@@ -49,9 +51,13 @@ A Q1/IEEE-ready **Urban Mobility Digital Twin** and **Boundary-Aware Personalize
 | :---: | :---: |
 | <img src="outputs/maps/fig16_dp_pareto_and_zone_fairness.png" width="100%" /> | <img src="outputs/maps/fig15_closed_loop_and_ambulance.png" width="100%" /> |
 
-| 130-TLS Microscopic V2I Green-Wave Preemption (`fig18`) | `FedST-Transformer` & Bottleneck $d_b$ Pareto (`fig19`) |
+| Traffic-Safe 130-TLS V2I Green-Wave (`fig18`) | `FedST-Transformer` & Bottleneck $d_b$ Pareto (`fig19`) |
 | :---: | :---: |
 | <img src="outputs/maps/fig18_greenwave_signal_preemption.png" width="100%" /> | <img src="outputs/maps/fig19_transformer_and_db_pareto.png" width="100%" /> |
+
+| Real 3D SRTM Elevation EV Audit & Sparse-25% California `PEMS04` (`fig20`) |
+| :---: |
+| <img src="outputs/maps/fig20_irbid_3d_elevation_ev_and_pems04.png" width="85%" /> |
 
 ---
 
@@ -65,11 +71,11 @@ IRBID_ROUTS/
 ├── data/
 │   ├── raw/                             # OSM GraphML/GeoJSON & TomTom Monday/Friday CSV profiles
 │   ├── sumo/                            # Calibrated SUMO network, 130-TLS signalized net, HBEFA3 speeds
-│   └── processed/                       # FedGraph .npz, 4-day IoV bundle, Day-5 spillback, K=4/6/8 .npz
+│   └── processed/                       # FedGraph .npz, SRTM DEM, 4-day IoV, Day-5 spillback, K=4/6/8 .npz
 ├── outputs/
-│   ├── maps/                            # 20 publication-grade 300-DPI figures (fig0..fig19) + HTML twins
+│   ├── maps/                            # 21 publication-grade 300-DPI figures (fig0..fig20) + HTML twins
 │   ├── models/                          # Trained 6-RSU checkpoint (fedtwin_stgnn_irbid.pt)
-│   └── results/                         # Verified JSON results (Phases 3, 5, 6, 7, Friday, PEMS08, Byzantine)
+│   └── results/                         # Verified JSON results (Phases 3, 5, 6, 7, 8, Friday, PEMS04/08, EV)
 └── src/
     ├── phase1_gis/                      # OSMnx extraction, contiguous RSU partitioning, GIS maps
     ├── phase2_digital_twin/             # TomTom Orbis v2 client, SUMO builder & calibration
@@ -78,6 +84,7 @@ IRBID_ROUTS/
     ├── phase5_q1_upgrades/              # Day-5 spillback, Colab Q1 stress suite, closed-loop TraCI
     ├── phase6_paper/                    # Formal RDP, SDG ROI, Strong-DP, Byzantine, K-sens, Friday & PEMS08
     ├── phase7_journal/                  # 130-TLS Green-Wave TraCI preemption, FedST-Transformer & d_b sweep
+    ├── phase8_q1_final/                 # Safe 3s Y+1s AR Intergreen, Sparse-25% PEMS04, & 3D SRTM EV physics
     └── system/                          # CPU inference & eco-routing engine (FedTwinEngine)
 ```
 
@@ -99,9 +106,10 @@ python src/phase6_paper/run_q1_deep_diagnostics.py
 python src/phase6_paper/run_byzantine_spoofing_test.py
 python src/phase6_paper/run_friday_zeroshot_transfer.py
 
-# Phase 7: Microscopic 130-TLS V2I Green-Wave Hospital Preemption
-python src/phase7_journal/run_greenwave_preemption.py
-python src/phase7_journal/visualize_phase7.py
+# Phase 7 & 8: Traffic-Safe 130-TLS Green-Wave & Real 3D SRTM EV Audit
+python src/phase8_q1_final/run_safe_greenwave_preemption.py
+python src/phase8_q1_final/run_3d_elevation_ev_audit.py
+python src/phase8_q1_final/visualize_phase8.py
 ```
 
 ### 2. Cloud GPU Benchmarks (Google Colab Tesla T4)
@@ -109,6 +117,7 @@ python src/phase7_journal/visualize_phase7.py
 * `scripts/run_k_sensitivity_colab.py` — 3-seed $K \in \{4, 6, 8\}$ partitioning granularity sensitivity
 * `scripts/run_pems08_colab.py` — External 3-seed California `PEMS08` (`170` loop detectors) generalization
 * `scripts/run_phase7_colab.py` — 3-seed `FedST-Transformer` vs. `FedTwin-STGNN` & $d_b \in \{4, 8, 16, 32\}$ ablation
+* `scripts/run_pems04_colab.py` — External 3-seed sparse-25% California `PEMS04` (`307` detectors) generalization
 
 ---
 

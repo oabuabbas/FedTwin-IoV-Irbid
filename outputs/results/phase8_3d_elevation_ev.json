@@ -1,0 +1,144 @@
+{
+  "terrain_summary": {
+    "source": "Open-Meteo Copernicus/SRTM DEM (2,480 arterial nodes)",
+    "elev_min_m": 466.0,
+    "elev_max_m": 700.0,
+    "elev_span_m": 234.0,
+    "elev_mean_m": 559.0,
+    "pct_arterial_links_gt_3pct_grade": 26.23,
+    "pct_arterial_links_gt_5pct_grade": 16.41,
+    "max_abs_grade_pct": 18.0,
+    "per_zone": [
+      {
+        "zone": 0,
+        "name": "RSU-0 (Yarmouk)",
+        "elev_min_m": 564.0,
+        "elev_max_m": 700.0,
+        "elev_mean_m": 613.7,
+        "elev_std_m": 36.9,
+        "pct_steep_gt3pct": 31.85
+      },
+      {
+        "zone": 1,
+        "name": "RSU-1 (Al-Bariha)",
+        "elev_min_m": 466.0,
+        "elev_max_m": 548.0,
+        "elev_mean_m": 497.8,
+        "elev_std_m": 14.7,
+        "pct_steep_gt3pct": 30.4
+      },
+      {
+        "zone": 2,
+        "name": "RSU-2 (East)",
+        "elev_min_m": 531.0,
+        "elev_max_m": 576.0,
+        "elev_mean_m": 561.7,
+        "elev_std_m": 8.8,
+        "pct_steep_gt3pct": 13.26
+      },
+      {
+        "zone": 3,
+        "name": "RSU-3 (South-East)",
+        "elev_min_m": 569.0,
+        "elev_max_m": 645.0,
+        "elev_mean_m": 595.0,
+        "elev_std_m": 15.5,
+        "pct_steep_gt3pct": 20.92
+      },
+      {
+        "zone": 4,
+        "name": "RSU-4 (Downtown)",
+        "elev_min_m": 474.0,
+        "elev_max_m": 582.0,
+        "elev_mean_m": 549.8,
+        "elev_std_m": 19.6,
+        "pct_steep_gt3pct": 40.6
+      },
+      {
+        "zone": 5,
+        "name": "RSU-5 (North-East)",
+        "elev_min_m": 498.0,
+        "elev_max_m": 571.0,
+        "elev_mean_m": 539.6,
+        "elev_std_m": 20.6,
+        "pct_steep_gt3pct": 22.76
+      }
+    ]
+  },
+  "ev_physics_params": {
+    "mass_kg": 1650.0,
+    "Cr": 0.012,
+    "CdA_m2": 0.65,
+    "eta_drive": 0.88,
+    "eta_regen": 0.6,
+    "aux_power_w": 1200.0,
+    "eval_window": "Day-4 14:00 peak (14:00-14:20 mean true edge speed)",
+    "od_trips_evaluated": 300,
+    "engine_inference_ms": 290.7
+  },
+  "policies": {
+    "Static_ShortestTime": {
+      "num_trips": 300,
+      "mean_net_wh": 665.33,
+      "mean_traction_wh": 767.18,
+      "mean_regen_wh": 101.85,
+      "regen_recovery_pct": 13.28,
+      "mean_duration_s": 697.4,
+      "mean_length_m": 4948.2,
+      "wh_per_km": 134.46
+    },
+    "FedTwin_Flat_Eco": {
+      "num_trips": 300,
+      "mean_net_wh": 660.79,
+      "mean_traction_wh": 764.55,
+      "mean_regen_wh": 103.76,
+      "regen_recovery_pct": 13.57,
+      "mean_duration_s": 704.33,
+      "mean_length_m": 4834.6,
+      "wh_per_km": 136.68
+    },
+    "FedTwin_3D_EV_Eco": {
+      "num_trips": 300,
+      "mean_net_wh": 657.24,
+      "mean_traction_wh": 753.79,
+      "mean_regen_wh": 96.55,
+      "regen_recovery_pct": 12.81,
+      "mean_duration_s": 707.34,
+      "mean_length_m": 4860.0,
+      "wh_per_km": 135.23
+    }
+  },
+  "comparisons": {
+    "3d_ev_saving_vs_static_pct": 1.22,
+    "3d_ev_saving_vs_static_wh": 8.09,
+    "3d_ev_saving_vs_flat_eco_pct": 0.54,
+    "3d_ev_saving_vs_flat_eco_wh": 3.55,
+    "effective_ev_range_extension_pct": 1.23
+  },
+  "annualized_fleet_scenarios": [
+    {
+      "ev_penetration_pct": 10,
+      "annual_mwh_saved": 11.81,
+      "annual_grid_tco2_abated": 5.67,
+      "annual_electricity_jod_saved": 1417.0
+    },
+    {
+      "ev_penetration_pct": 25,
+      "annual_mwh_saved": 29.52,
+      "annual_grid_tco2_abated": 14.17,
+      "annual_electricity_jod_saved": 3542.0
+    },
+    {
+      "ev_penetration_pct": 50,
+      "annual_mwh_saved": 59.03,
+      "annual_grid_tco2_abated": 28.34,
+      "annual_electricity_jod_saved": 7084.0
+    },
+    {
+      "ev_penetration_pct": 100,
+      "annual_mwh_saved": 118.07,
+      "annual_grid_tco2_abated": 56.67,
+      "annual_electricity_jod_saved": 14168.0
+    }
+  ]
+}

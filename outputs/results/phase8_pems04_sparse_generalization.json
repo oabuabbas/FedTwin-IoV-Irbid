@@ -1,0 +1,179 @@
+{
+  "dataset": "PEMS04 (San Francisco Bay Area Highway, 307 Loop Detectors, 59 Days) @ 25% Sparse Sensing",
+  "unit": "mph",
+  "protocol": {
+    "rounds": 10,
+    "batch_size": 128,
+    "train_stride": 3,
+    "sparse_obs_pct": 25.02,
+    "seeds": [
+      42,
+      123,
+      2026
+    ]
+  },
+  "graph_stats": {
+    "num_nodes": 307,
+    "num_directed_edges": 702,
+    "num_zones": 6,
+    "num_cross_edges": 12,
+    "edge_cut_pct": 1.71,
+    "train_windows": 3394,
+    "val_windows": 3383,
+    "test_windows": 3384
+  },
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "total_runtime_seconds": 1446.33,
+  "multiseed_benchmark": [
+    {
+      "model": "FedGRU (No Graph)",
+      "MAE_mean": 1.7263,
+      "MAE_std": 0.0023,
+      "RMSE_mean": 3.8327,
+      "RMSE_std": 0.0067,
+      "MAPE_mean": 3.603,
+      "comm_mb": 2.46,
+      "num_params": 5124,
+      "per_seed_MAE": [
+        1.725,
+        1.729,
+        1.725
+      ],
+      "paired_ttest_p": 0.8439,
+      "wilcoxon_p": 2.507e-06,
+      "pooled_ttest_p": 0.7816,
+      "t_stat": 0.197
+    },
+    {
+      "model": "Standard FedAvg-GNN",
+      "MAE_mean": 1.7203,
+      "MAE_std": 0.0032,
+      "RMSE_mean": 3.8073,
+      "RMSE_std": 0.0045,
+      "MAPE_mean": 3.603,
+      "comm_mb": 3.489,
+      "num_params": 7268,
+      "per_seed_MAE": [
+        1.719,
+        1.724,
+        1.718
+      ],
+      "paired_ttest_p": 2.446e-31,
+      "wilcoxon_p": 5.776e-49,
+      "pooled_ttest_p": 4.134e-58,
+      "t_stat": 11.763
+    },
+    {
+      "model": "FedTCN-GNN (Dilated TCN)",
+      "MAE_mean": 1.7137,
+      "MAE_std": 0.0025,
+      "RMSE_mean": 3.8107,
+      "RMSE_std": 0.0012,
+      "MAPE_mean": 3.607,
+      "comm_mb": 7.713,
+      "num_params": 16068,
+      "per_seed_MAE": [
+        1.716,
+        1.711,
+        1.714
+      ],
+      "paired_ttest_p": 7.411e-50,
+      "wilcoxon_p": 5.329e-92,
+      "pooled_ttest_p": 1.71e-110,
+      "t_stat": 15.092
+    },
+    {
+      "model": "FedST-Transformer",
+      "MAE_mean": 1.7,
+      "MAE_std": 0.004,
+      "RMSE_mean": 3.7807,
+      "RMSE_std": 0.0012,
+      "MAPE_mean": 3.563,
+      "comm_mb": 9.569,
+      "num_params": 21124,
+      "per_seed_MAE": [
+        1.7,
+        1.704,
+        1.696
+      ],
+      "paired_ttest_p": 8.489e-169,
+      "wilcoxon_p": 6.696e-218,
+      "pooled_ttest_p": 0.0,
+      "t_stat": 29.341
+    },
+    {
+      "model": "Centralized ST-GNN",
+      "MAE_mean": 1.7323,
+      "MAE_std": 0.0032,
+      "RMSE_mean": 3.851,
+      "RMSE_std": 0.0156,
+      "MAPE_mean": 3.597,
+      "comm_mb": 33.34,
+      "num_params": 7332,
+      "per_seed_MAE": [
+        1.736,
+        1.73,
+        1.731
+      ],
+      "paired_ttest_p": 3.41e-33,
+      "wilcoxon_p": 2.428e-12,
+      "pooled_ttest_p": 5.152e-63,
+      "t_stat": -12.133
+    },
+    {
+      "model": "FedTwin w/o Boundary",
+      "MAE_mean": 1.7267,
+      "MAE_std": 0.0031,
+      "RMSE_mean": 3.8137,
+      "RMSE_std": 0.0111,
+      "MAPE_mean": 3.587,
+      "comm_mb": 2.918,
+      "num_params": 7332,
+      "per_seed_MAE": [
+        1.73,
+        1.726,
+        1.724
+      ],
+      "paired_ttest_p": 0.1445,
+      "wilcoxon_p": 0.8413,
+      "pooled_ttest_p": 0.1888,
+      "t_stat": -1.46
+    },
+    {
+      "model": "FedTwin-STGNN (Proposed)",
+      "MAE_mean": 1.7263,
+      "MAE_std": 0.0021,
+      "RMSE_mean": 3.814,
+      "RMSE_std": 0.011,
+      "MAPE_mean": 3.583,
+      "comm_mb": 16.234,
+      "num_params": 7921,
+      "per_seed_MAE": [
+        1.728,
+        1.727,
+        1.724
+      ]
+    }
+  ],
+  "cold_start_5pct_z0": {
+    "target_zone": 0,
+    "local_history_pct": 5,
+    "Local-Only ST-GNN": {
+      "target_zone_MAE_mph": 1.267,
+      "target_zone_RMSE_mph": 3.184,
+      "city_MAE_mph": 1.712
+    },
+    "Standard FedAvg-GNN": {
+      "target_zone_MAE_mph": 1.173,
+      "target_zone_RMSE_mph": 2.935,
+      "city_MAE_mph": 1.72
+    },
+    "FedTwin-STGNN (Proposed)": {
+      "target_zone_MAE_mph": 1.2,
+      "target_zone_RMSE_mph": 3.04,
+      "city_MAE_mph": 1.731
+    },
+    "cold_start_reduction_pct": 5.29
+  }
+}

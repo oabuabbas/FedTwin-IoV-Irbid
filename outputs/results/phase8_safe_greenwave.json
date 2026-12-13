@@ -1,0 +1,321 @@
+{
+  "safety_protocol": {
+    "yellow_clearance_s": 3,
+    "all_red_clearance_s": 1,
+    "intergreen_total_s": 4,
+    "preempt_radius_m": 150.0,
+    "tie_breaker": "Deterministic nearest-to-stopline (distance_m, amb_id)",
+    "installed_tls_count": 130,
+    "engine_inference_ms": 130.17
+  },
+  "run_metadata": {
+    "Static_FixedTLS": {
+      "runtime_s": 36.45,
+      "total_completed_trips": 3286,
+      "ambulances_completed": 6,
+      "yellow_allred_transitions": 0,
+      "conflict_arbitrations": 0,
+      "collisions_detected": 0,
+      "ambulance_teleports": 0
+    },
+    "FedTwin_RouteOnly": {
+      "runtime_s": 43.6,
+      "total_completed_trips": 3298,
+      "ambulances_completed": 6,
+      "yellow_allred_transitions": 0,
+      "conflict_arbitrations": 0,
+      "collisions_detected": 0,
+      "ambulance_teleports": 0
+    },
+    "FedTwin_Safe_GreenWave": {
+      "runtime_s": 73.54,
+      "total_completed_trips": 3309,
+      "ambulances_completed": 6,
+      "yellow_allred_transitions": 39,
+      "conflict_arbitrations": 0,
+      "collisions_detected": 0,
+      "ambulance_teleports": 0
+    }
+  },
+  "summary": {
+    "mean_static_duration_s": 1126.8,
+    "mean_route_only_duration_s": 933.8,
+    "mean_safe_greenwave_duration_s": 805.8,
+    "mean_total_saved_vs_static_s": 321.0,
+    "mean_total_saved_vs_static_pct": 23.16,
+    "mean_greenwave_gain_vs_route_only_s": 128.0,
+    "mean_greenwave_gain_vs_route_only_pct": 13.29,
+    "max_total_saved_vs_static_s": 1112.0,
+    "max_total_saved_vs_static_pct": 58.71,
+    "mean_signal_wait_static_s": 252.5,
+    "mean_signal_wait_route_only_s": 125.5,
+    "mean_signal_wait_safe_greenwave_s": 5.0
+  },
+  "corridors": [
+    {
+      "amb_id": "amb_0",
+      "hospital_name": "Princess Basma Teaching Hospital",
+      "hospital_short": "Princess Basma",
+      "sector": "Public (MoH - Primary Trauma)",
+      "origin_name": "Yarmouk Univ. South",
+      "static_fixed_tls": {
+        "duration_s": 1894.0,
+        "waiting_time_s": 986.0,
+        "time_loss_s": 1276.6,
+        "route_length_m": 4865.1,
+        "tls_encountered": 10
+      },
+      "fedtwin_route_only": {
+        "duration_s": 1083.0,
+        "waiting_time_s": 319.0,
+        "time_loss_s": 471.9,
+        "route_length_m": 5281.4,
+        "tls_encountered": 11
+      },
+      "fedtwin_safe_greenwave": {
+        "duration_s": 782.0,
+        "waiting_time_s": 25.0,
+        "time_loss_s": 170.8,
+        "route_length_m": 5281.4,
+        "tls_preempted_count": 11
+      },
+      "route_only_saved_vs_static_s": 811.0,
+      "route_only_saved_vs_static_pct": 42.82,
+      "greenwave_gain_vs_route_only_s": 301.0,
+      "greenwave_gain_vs_route_only_pct": 27.79,
+      "total_saved_vs_static_s": 1112.0,
+      "total_saved_vs_static_pct": 58.71
+    },
+    {
+      "amb_id": "amb_1",
+      "hospital_name": "Princess Rahma & Badea Hospital",
+      "hospital_short": "Rahma & Badea",
+      "sector": "Public (MoH - Pediatric & Maternity)",
+      "origin_name": "Al-Bariha / NW Irbid",
+      "static_fixed_tls": {
+        "duration_s": 1219.0,
+        "waiting_time_s": 2.0,
+        "time_loss_s": 157.7,
+        "route_length_m": 8112.3,
+        "tls_encountered": 5
+      },
+      "fedtwin_route_only": {
+        "duration_s": 1217.0,
+        "waiting_time_s": 0.0,
+        "time_loss_s": 156.2,
+        "route_length_m": 7580.8,
+        "tls_encountered": 4
+      },
+      "fedtwin_safe_greenwave": {
+        "duration_s": 1222.0,
+        "waiting_time_s": 0.0,
+        "time_loss_s": 160.8,
+        "route_length_m": 7580.8,
+        "tls_preempted_count": 4
+      },
+      "route_only_saved_vs_static_s": 2.0,
+      "route_only_saved_vs_static_pct": 0.16,
+      "greenwave_gain_vs_route_only_s": -5.0,
+      "greenwave_gain_vs_route_only_pct": -0.41,
+      "total_saved_vs_static_s": -3.0,
+      "total_saved_vs_static_pct": -0.25
+    },
+    {
+      "amb_id": "amb_2",
+      "hospital_name": "Irbid Specialty Hospital",
+      "hospital_short": "Irbid Specialty",
+      "sector": "Private (General & ER)",
+      "origin_name": "Downtown Clock Tower",
+      "static_fixed_tls": {
+        "duration_s": 682.0,
+        "waiting_time_s": 81.0,
+        "time_loss_s": 201.9,
+        "route_length_m": 4012.3,
+        "tls_encountered": 4
+      },
+      "fedtwin_route_only": {
+        "duration_s": 586.0,
+        "waiting_time_s": 68.0,
+        "time_loss_s": 129.7,
+        "route_length_m": 4404.2,
+        "tls_encountered": 6
+      },
+      "fedtwin_safe_greenwave": {
+        "duration_s": 521.0,
+        "waiting_time_s": 1.0,
+        "time_loss_s": 64.9,
+        "route_length_m": 4404.2,
+        "tls_preempted_count": 6
+      },
+      "route_only_saved_vs_static_s": 96.0,
+      "route_only_saved_vs_static_pct": 14.08,
+      "greenwave_gain_vs_route_only_s": 65.0,
+      "greenwave_gain_vs_route_only_pct": 11.09,
+      "total_saved_vs_static_s": 161.0,
+      "total_saved_vs_static_pct": 23.61
+    },
+    {
+      "amb_id": "amb_3",
+      "hospital_name": "Ibn Al-Nafis Hospital",
+      "hospital_short": "Ibn Al-Nafis",
+      "sector": "Private (General & ER)",
+      "origin_name": "Al-Bariha West",
+      "static_fixed_tls": {
+        "duration_s": 1373.0,
+        "waiting_time_s": 257.0,
+        "time_loss_s": 495.3,
+        "route_length_m": 8025.4,
+        "tls_encountered": 14
+      },
+      "fedtwin_route_only": {
+        "duration_s": 1041.0,
+        "waiting_time_s": 95.0,
+        "time_loss_s": 233.8,
+        "route_length_m": 8110.0,
+        "tls_encountered": 9
+      },
+      "fedtwin_safe_greenwave": {
+        "duration_s": 933.0,
+        "waiting_time_s": 4.0,
+        "time_loss_s": 126.1,
+        "route_length_m": 8110.0,
+        "tls_preempted_count": 9
+      },
+      "route_only_saved_vs_static_s": 332.0,
+      "route_only_saved_vs_static_pct": 24.18,
+      "greenwave_gain_vs_route_only_s": 108.0,
+      "greenwave_gain_vs_route_only_pct": 10.37,
+      "total_saved_vs_static_s": 440.0,
+      "total_saved_vs_static_pct": 32.05
+    },
+    {
+      "amb_id": "amb_4",
+      "hospital_name": "Irbid Islamic Hospital",
+      "hospital_short": "Irbid Islamic",
+      "sector": "Private (General & ER)",
+      "origin_name": "Al-Rabiyah West",
+      "static_fixed_tls": {
+        "duration_s": 563.0,
+        "waiting_time_s": 51.0,
+        "time_loss_s": 114.5,
+        "route_length_m": 3554.8,
+        "tls_encountered": 4
+      },
+      "fedtwin_route_only": {
+        "duration_s": 561.0,
+        "waiting_time_s": 45.0,
+        "time_loss_s": 113.8,
+        "route_length_m": 3539.3,
+        "tls_encountered": 4
+      },
+      "fedtwin_safe_greenwave": {
+        "duration_s": 515.0,
+        "waiting_time_s": 0.0,
+        "time_loss_s": 67.7,
+        "route_length_m": 3539.3,
+        "tls_preempted_count": 4
+      },
+      "route_only_saved_vs_static_s": 2.0,
+      "route_only_saved_vs_static_pct": 0.36,
+      "greenwave_gain_vs_route_only_s": 46.0,
+      "greenwave_gain_vs_route_only_pct": 8.2,
+      "total_saved_vs_static_s": 48.0,
+      "total_saved_vs_static_pct": 8.53
+    },
+    {
+      "amb_id": "amb_5",
+      "hospital_name": "Rosary Sisters Hospital",
+      "hospital_short": "Rosary Sisters",
+      "sector": "Private (General & ER)",
+      "origin_name": "North Bus Station / Hakama",
+      "static_fixed_tls": {
+        "duration_s": 1030.0,
+        "waiting_time_s": 138.0,
+        "time_loss_s": 264.3,
+        "route_length_m": 7343.0,
+        "tls_encountered": 10
+      },
+      "fedtwin_route_only": {
+        "duration_s": 1115.0,
+        "waiting_time_s": 226.0,
+        "time_loss_s": 348.9,
+        "route_length_m": 7349.1,
+        "tls_encountered": 10
+      },
+      "fedtwin_safe_greenwave": {
+        "duration_s": 862.0,
+        "waiting_time_s": 0.0,
+        "time_loss_s": 96.0,
+        "route_length_m": 7343.0,
+        "tls_preempted_count": 10
+      },
+      "route_only_saved_vs_static_s": -85.0,
+      "route_only_saved_vs_static_pct": -8.25,
+      "greenwave_gain_vs_route_only_s": 253.0,
+      "greenwave_gain_vs_route_only_pct": 22.69,
+      "total_saved_vs_static_s": 168.0,
+      "total_saved_vs_static_pct": 16.31
+    }
+  ],
+  "civilian_cross_street_audit": {
+    "paired_vehicle_count": 2090,
+    "depart_window": "13:20-14:00",
+    "policies": {
+      "Static_FixedTLS": {
+        "count": 2090,
+        "mean_duration_s": 967.54,
+        "mean_waiting_time_s": 153.13,
+        "mean_time_loss_s": 274.47
+      },
+      "FedTwin_RouteOnly": {
+        "count": 2090,
+        "mean_duration_s": 970.1,
+        "mean_waiting_time_s": 154.36,
+        "mean_time_loss_s": 276.52
+      },
+      "FedTwin_Safe_GreenWave": {
+        "count": 2090,
+        "mean_duration_s": 953.27,
+        "mean_waiting_time_s": 138.88,
+        "mean_time_loss_s": 259.65
+      }
+    },
+    "greenwave_delta_time_loss_vs_route_only_s": -16.87,
+    "greenwave_delta_time_loss_vs_route_only_pct": -6.1,
+    "greenwave_delta_time_loss_vs_static_s": -14.82,
+    "greenwave_delta_time_loss_vs_static_pct": -5.4
+  },
+  "simultaneous_conflict_stress_test": {
+    "intersection_tls_id": "n_2055",
+    "FixedTLS_Conflict": {
+      "conf_amb_A": {
+        "duration_s": 55.0,
+        "waiting_time_s": 31.0,
+        "route_length_m": 144.5
+      },
+      "conf_amb_B": {
+        "duration_s": 48.0,
+        "waiting_time_s": 25.0,
+        "route_length_m": 113.8
+      },
+      "conflict_arbitration_ticks": 0,
+      "yellow_allred_transitions": 0,
+      "collisions": 0
+    },
+    "Safe_GreenWave_Conflict": {
+      "conf_amb_A": {
+        "duration_s": 18.0,
+        "waiting_time_s": 0.0,
+        "route_length_m": 144.5
+      },
+      "conf_amb_B": {
+        "duration_s": 20.0,
+        "waiting_time_s": 0.0,
+        "route_length_m": 113.8
+      },
+      "conflict_arbitration_ticks": 13,
+      "yellow_allred_transitions": 5,
+      "collisions": 0
+    }
+  }
+}
