@@ -1,7 +1,6 @@
 # FedTwin-IoV: Privacy-Preserving Boundary-Aware Federated Digital Twin for Sustainable Urban Mobility in Irbid, Jordan
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Target-IEEE%20T--ITS%20%7C%20Track%2005-0F172A?style=for-the-badge" alt="IEEE T-ITS / Track 05" />
   <img src="https://img.shields.io/badge/PyTorch-FedTwin--STGNN-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
   <img src="https://img.shields.io/badge/Digital%20Twin-Eclipse%20SUMO%201.29-059669?style=for-the-badge" alt="SUMO" />
   <img src="https://img.shields.io/badge/Anchoring-TomTom%20Orbis%20v2-DF1B12?style=for-the-badge" alt="TomTom Orbis" />
@@ -15,7 +14,7 @@
 **Repository:** [https://github.com/oabuabbas/FedTwin-IoV-Irbid](https://github.com/oabuabbas/FedTwin-IoV-Irbid)  
 **Archived DOI:** [https://doi.org/10.5281/zenodo.24972647](https://doi.org/10.5281/zenodo.24972647) (Concept DOI — latest release; `v1.0.0`: `10.5281/zenodo.24972648`)
 
-A Q1/IEEE-ready **Urban Mobility Digital Twin** and **Boundary-Aware Personalized Federated Spatio-Temporal Graph Neural Network (`FedTwin-STGNN`)** validated on the arterial road network of **Irbid City (Al-Qasabah District), Jordan**, and externally verified on **California `PEMS08` (`170` sensors)** and **sparse-25% California `PEMS04` (`307` sensors)**.
+An **Urban Mobility Digital Twin** and **Boundary-Aware Personalized Federated Spatio-Temporal Graph Neural Network (`FedTwin-STGNN`)** validated on the arterial road network of **Irbid City (Al-Qasabah District), Jordan**, and externally verified on **California `PEMS08` (`170` sensors)** and **sparse-25% California `PEMS04` (`307` sensors)**.
 
 <p align="center">
   <img src="outputs/maps/fig0_fedtwin_system_architecture.png" width="96%" alt="FedTwin-IoV Four-Tier System Architecture" />
